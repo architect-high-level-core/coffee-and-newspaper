@@ -12,6 +12,18 @@ image_credit: "Photo: Victor Grigas, “Wikimedia Foundation Servers-8055 35” 
 image_license: "CC BY-SA 3.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
 image_description: "Server racks of the Wikimedia Foundation, photographed in 2012. The picture is a generic illustration of the computing hardware that AI models are trained and served on; it does not show any of the companies or models discussed in this article."
+audio: /assets/audio/new-ai-models-week-niji-8-magi-2-lingsante-ming-image.mp3
+audio_voice: Andrew
+audio_duration: "10:40"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 78, title: "The short version"}
+  - {t: 145, title: "Midjourney Niji 8"}
+  - {t: 221, title: "Sand AI MAGI-2"}
+  - {t: 344, title: "inclusionAI LingSante-3.1-flash"}
+  - {t: 425, title: "Ming-Image-0.2-Design"}
+  - {t: 501, title: "Taan V1: music that follows the clock"}
+  - {t: 565, title: "Facts versus predictions"}
 ---
 
 Every week brings new AI models, but only a few are more than a version number. This overview covers five releases from **22 to 29 November 2026** that were announced by the companies themselves and can be checked: one image model for anime art, one video model that also creates sound, one open medical language model, one open design image model and one music model built for precise timing.
