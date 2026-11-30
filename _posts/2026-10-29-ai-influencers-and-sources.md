@@ -2,6 +2,7 @@
 layout: post
 title: "Who to Follow in AI: Matthew Berman, Andrej Karpathy, Ethan Mollick and Lex Fridman, Plus the Best AI News Sources Beyond X and Reddit"
 date: 2026-10-29 00:03:00 +0100
+last_modified_at: 2026-11-30
 slug: ai-influencers-and-sources
 tags: [AI, AI news, AI influencers, Matthew Berman, Forward Future, Andrej Karpathy, Ethan Mollick, One Useful Thing, Lex Fridman, YouTube, podcasts, newsletters, Substack, Hugging Face, arXiv, OpenRouter, Arena, Artificial Analysis, Hacker News, Product Hunt]
 description: "Many people now follow AI news through a handful of personalities rather than through newspapers. This post profiles four of the most influential voices…"
@@ -27,6 +28,8 @@ audio_chapters:
 ---
 
 Many people now follow AI news through a handful of personalities rather than through newspapers. This post profiles four of the most influential voices – YouTuber and newsletter founder Matthew Berman, researcher-educator Andrej Karpathy, Wharton professor Ethan Mollick and podcaster Lex Fridman – and then lists the best places to follow AI outside X and Reddit, grouped by what you want to get out of them.
+
+*Updated 30 November 2026: added There's An AI For That to Tools and products.*
 
 **How we checked:** follower counts on X come from X's public profile data, read on October 29, 2026 (around 01:15 Istanbul time, UTC+3). YouTube subscriber counts come from the third-party trackers vidIQ, TubeGrade and TubeStats (YouTube itself rounds public counts), dated as shown. Newsletter sizes are, unless stated otherwise, the publishers' own claims on their websites or Substack pages and are marked "self-reported". Recent examples were read directly on X, YouTube, Substack and the podcasts' own sites. We did not use Reddit. We have no business relationship with anyone named here, and we did not subscribe to any of the services.
 
@@ -170,6 +173,7 @@ X and Reddit are fast but noisy. The sources below are easier to follow, often m
 
 ### Tools and products (what can I use?)
 
+- **There's An AI For That (TAAFT)** (free to browse and subscribe): a large AI tools directory with a daily newsletter of new tools, short news items and prompts. Tool listings and newsletter spots are sold to makers, so featured tools are a mix of editorial picks and paid placements. [theresanaiforthat.com](https://theresanaiforthat.com) · [newsletter.theresanaiforthat.com](https://newsletter.theresanaiforthat.com/)
 - **Product Hunt** (free): daily launches of new apps, many of them AI tools, with user votes and comments. [producthunt.com](https://www.producthunt.com)
 - **Hugging Face Hub** (free; paid options for hosting): the main library of downloadable open models and demos. [huggingface.co](https://huggingface.co)
 - **Future Tools** (free): Matt Wolfe's curated directory of AI tools plus a newsletter ("250,000+ readers", self-reported). [futuretools.io](https://www.futuretools.io)
@@ -260,6 +264,8 @@ X and Reddit are fast but noisy. The sources below are easier to follow, often m
 - [Hugging Face Papers](https://huggingface.co/papers)
 - [alphaXiv](https://www.alphaxiv.org)
 - [Epoch AI](https://epoch.ai)
+- [There's An AI For That: About](https://theresanaiforthat.com/about/)
+- [There's An AI For That: Launch](https://theresanaiforthat.com/launch/)
 - [Product Hunt](https://www.producthunt.com)
 - [Hugging Face Hub](https://huggingface.co)
 - [Future Tools](https://www.futuretools.io)
