@@ -12,6 +12,18 @@ image_credit: "Drawing: “Elevation of the South Front. / Plan of the first Flo
 image_license: "Public domain"
 image_license_url: "https://commons.wikimedia.org/wiki/File:Elevation_of_the_South_Front._-_Plan_of_the_first_Floor_-_NARA_-_102279186.jpg"
 image_description: "A drawing sheet from 1841 held by the U.S. National Archives, combining an elevation and a floor plan on one sheet with a scale bar. It illustrates the classic idea that paper space layouts reproduce digitally: several views of one model arranged on one printable sheet. It does not show any software or AI-generated work."
+audio: /assets/audio/ai-2d-drafting-mcp-dxf-dwg-paper-space-open-tools.mp3
+audio_voice: Ryan
+audio_duration: "16:49"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 55, title: "The short version"}
+  - {t: 138, title: "Key terms in plain English"}
+  - {t: 234, title: "Why 2D is easier for AI than it looks"}
+  - {t: 346, title: "MCP servers for 2D drafting"}
+  - {t: 539, title: "Paper space and viewports"}
+  - {t: 684, title: "DWG: what changed this week with…"}
+  - {t: 819, title: "New open drafting apps with MCP built in"}
 ---
 
 On 22 November we looked at [local MCP gateways that let AI control open CAD programs such as FreeCAD](https://thearchitecthighlevel.com/2026/11/22/local-mcp-gateways-ai-open-cad-freecad/), mostly from a 3D point of view. This follow-up is about a part of the job that matters every day for small architecture, landscape and interior design offices: **2D drawings**. Plans, sections, sheets with title blocks, and the file formats DXF and DWG that clients and consultants exchange every day.
