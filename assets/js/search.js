@@ -85,9 +85,9 @@
       .then(function (d) { index = prep(d); return d; });
     return loading;
   }
-  function item(h, words, q, withText) {
-    var p = h.p, href = p.url + (p.url.indexOf('?') > -1 ? '&' : '?') + 'hl=' + encodeURIComponent(q.trim());
-    return '<a class="sr-item" href="' + esc(href) + '">' +
+  function item(h, words, withText) {
+    var p = h.p;
+    return '<a class="sr-item" href="' + esc(p.url) + '">' +
       (p.image ? '<img src="' + esc(p.image) + '" alt="" loading="lazy">' : '<span class="sr-ph"></span>') +
       '<span class="sr-txt"><span class="sr-t">' + mark(p.title, words) + '</span>' +
       (withText ? '<span class="sr-s">' + snippet(p.content, words) + '</span>' : '') +
@@ -97,8 +97,8 @@
     var res = search(index, q);
     if (!res.words.length) { panel.hidden = true; panel.innerHTML = ''; return; }
     var html = '';
-    if (res.title.length) html += '<p class="sr-h">In title <span>' + res.title.length + '</span></p>' + res.title.map(function (h) { return item(h, res.words, q, false); }).join('');
-    if (res.text.length) html += '<p class="sr-h">In article text <span>' + res.text.length + '</span></p>' + res.text.map(function (h) { return item(h, res.words, q, true); }).join('');
+    if (res.title.length) html += '<p class="sr-h">In title <span>' + res.title.length + '</span></p>' + res.title.map(function (h) { return item(h, res.words, false); }).join('');
+    if (res.text.length) html += '<p class="sr-h">In article text <span>' + res.text.length + '</span></p>' + res.text.map(function (h) { return item(h, res.words, true); }).join('');
     panel.innerHTML = html || '<p class="sr-none">' + esc(empty) + '</p>';
     panel.scrollTop = 0;
     panel.hidden = false;
@@ -116,5 +116,10 @@
   });
   document.addEventListener('click', function (e) { if (!box.contains(e.target)) panel.hidden = true; });
   var params = new URLSearchParams(location.search);
+  if (params.get('hl')) {
+    params.delete('hl');
+    var s = params.toString();
+    try { history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '') + location.hash); } catch (e) {}
+  }
   if (params.get('q')) { input.value = params.get('q'); load().then(function () { render(input.value); }); }
 })();
