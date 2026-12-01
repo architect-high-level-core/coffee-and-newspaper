@@ -12,6 +12,17 @@ image_credit: "Photo: BalticServers.com (Wikimedia Commons user Fleshas), “Bal
 image_license: "CC BY-SA 3.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
 image_description: "A server room of the Lithuanian hosting company BalticServers, photographed in 2013. It stands symbolically for the infrastructure on which AI models and agents run. It does not show any of the systems, companies or incidents mentioned in this post."
+audio: /assets/audio/ai-security-prompt-injection-supply-chain-ai-cyberattacks.mp3
+audio_voice: Andrew
+audio_duration: "15:21"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 50, title: "The short version"}
+  - {t: 143, title: "Key terms in plain English"}
+  - {t: 217, title: "AI-driven attacks"}
+  - {t: 448, title: "Model and supply-chain attacks"}
+  - {t: 581, title: "Prompt injection"}
+  - {t: 751, title: "What actually helps"}
 ---
 
 AI assistants no longer just answer questions. They read emails, browse the web, open GitHub issues, run commands and download models. Every one of those abilities is also a door for attackers. The last few weeks have produced an unusually dense series of real cases and research results that show how these doors are being used, and in one case, how attackers now use AI agents themselves.
