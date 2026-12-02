@@ -77,8 +77,8 @@ _posts/2026-10-24-product-hunt-ai-launches-claude-duet-nvidia.md:
 - _posts/2026-11-18-openclaw-new-features-x-posts.md
 _posts/2026-10-25-ai-video-creation-agents.md:
 - _posts/2026-11-01-prompting-google-ai-agents-game-testing.md
+- _posts/2026-12-02-ai-agents-everyday-use-what-works-hype.md
 - _posts/2026-11-04-particle-1-openclaw-plugins.md
-- _posts/2026-12-01-ai-security-prompt-injection-supply-chain-ai-cyberattacks.md
 _posts/2026-10-26-ai-agents-phone-sms-chat-email.md:
 - _posts/2026-10-18-dripcouncil-basementboys-openclaw.md
 - _posts/2026-11-18-openclaw-new-features-x-posts.md
@@ -112,8 +112,8 @@ _posts/2026-10-29-industrial-ai-applications.md:
 - _posts/2026-11-25-gemini-robotics-2-5-mercedes-apptronik-apollo.md
 - _posts/2026-11-10-tesla-project-crystal-sun-solar.md
 _posts/2026-10-30-ai-agent-escape-delaware-copilot-fusion.md:
-- _posts/2026-10-27-ai-tech-news-roundup.md
 - _posts/2026-10-29-deepseek-latest-news.md
+- _posts/2026-10-27-ai-tech-news-roundup.md
 - _posts/2026-10-23-ai-agents-monitoring-flint-engineering-ai.md
 _posts/2026-10-31-ai-in-gifted-education.md:
 - _posts/2026-10-17-yumento-ai-learning-platforms.md
@@ -342,4 +342,8 @@ _posts/2026-11-30-ai-2d-drafting-mcp-dxf-dwg-paper-space-open-tools.md:
 _posts/2026-12-01-ai-security-prompt-injection-supply-chain-ai-cyberattacks.md:
 - _posts/2026-11-18-openclaw-new-features-x-posts.md
 - _posts/2026-11-28-open-weight-ai-models-local-ai-guide.md
-- _posts/2026-11-24-ai-news-week-claude-ship-shirudo-deepmind-quantum.md
+- _posts/2026-12-02-ai-agents-everyday-use-what-works-hype.md
+_posts/2026-12-02-ai-agents-everyday-use-what-works-hype.md:
+- _posts/2026-12-01-ai-security-prompt-injection-supply-chain-ai-cyberattacks.md
+- _posts/2026-10-28-anthropic-ipo-microsoft-buyouts-lean-agents.md
+- _posts/2026-11-04-harness-engineering-ai-agents.md
