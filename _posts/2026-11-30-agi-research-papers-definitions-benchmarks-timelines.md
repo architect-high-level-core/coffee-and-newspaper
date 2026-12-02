@@ -23,6 +23,16 @@ faq:
     answer: "A series of benchmarks created by François Chollet and run by the ARC Prize Foundation. ARC-AGI-1 and -2 are grid puzzles that are easy for people but require learning a new rule from a few examples. ARC-AGI-3 is interactive: agents must explore unfamiliar game-like environments and work out the goals themselves."
   - question: "Why do some scientists criticise the AGI concept?"
     answer: "A 2025 position paper argues that treating AGI as the ‘north-star goal’ of AI research creates an illusion of consensus, encourages bad science and hides value choices. Other work shows that some apparent sudden ‘emergent abilities’ may be artefacts of how results are measured."
+audio: /assets/audio/agi-research-papers-definitions-benchmarks-timelines.mp3
+audio_voice: Andrew
+audio_duration: "12:55"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 55, title: "The short version"}
+  - {t: 138, title: "Definitions"}
+  - {t: 288, title: "Benchmarks"}
+  - {t: 452, title: "Timelines"}
+  - {t: 650, title: "FAQ"}
 ---
 
 "Artificial general intelligence" is the stated goal of several of the world's largest AI companies, and the word appears in policy papers, earnings calls and court filings. Yet there is no agreed definition, and scientists disagree about whether it can be measured at all. This post walks through the research papers that shape the debate: definitions, benchmarks, forecasts and critiques.
