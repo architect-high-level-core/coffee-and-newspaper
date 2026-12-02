@@ -12,6 +12,19 @@ image_credit: "Photo: Alejandro Escamilla, “Man with smartphone and laptop (Un
 image_license: "CC0 1.0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 image_description: "A man at a wooden desk using a smartphone and a laptop, photographed in 2013. It stands symbolically for everyday digital work that AI agents now promise to take over. It does not show any of the AI products, companies or people mentioned in this post."
+audio: /assets/audio/ai-agents-everyday-use-what-works-hype.mp3
+audio_voice: Andrew
+audio_duration: "17:06"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 50, title: "The short version"}
+  - {t: 143, title: "Key terms in plain English"}
+  - {t: 212, title: "The promise"}
+  - {t: 367, title: "The reality"}
+  - {t: 585, title: "What companies learn when agents meet…"}
+  - {t: 761, title: "What already works"}
+  - {t: 842, title: "What is still hype"}
+  - {t: 963, title: "Facts versus predictions"}
 ---
 
 2026 was sold as the year of the AI agent. In September and October, Meta, OpenAI and Anthropic each launched a personal agent that is supposed to work in the background, remember what matters to you and get things done on its own. At the same time, a series of surveys and studies has measured how people and companies actually use agents, and how often they go wrong.
