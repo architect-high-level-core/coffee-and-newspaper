@@ -23,6 +23,18 @@ faq:
     answer: "Only by radiating heat away, because there is no air or water to carry it off. The radiated power per square metre rises with the fourth power of the radiator’s temperature. One 2026 study estimates that a 1-megawatt orbital computing node needs about 2,500 square metres of radiator and about 5,640 square metres of solar panels."
   - question: "What are the risks for astronomy and space debris?"
     answer: "The American Astronomical Society says the satellites would be large, bright and numerous, would add infrared and radio noise and would raise collision risks. Astronomer Jonathan McDowell estimates each satellite could be about 150 metres across and visible to the naked eye. With many more objects in orbit, the risk of collision cascades, known as the Kessler syndrome, also grows."
+audio: /assets/audio/spacex-million-satellites-orbital-data-centers-science.mp3
+audio_voice: Andrew
+audio_duration: "14:25"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 57, title: "The short version"}
+  - {t: 139, title: "What SpaceX applied for"}
+  - {t: 217, title: "What the FCC approved on 25 November"}
+  - {t: 338, title: "The hardware"}
+  - {t: 401, title: "What the science says"}
+  - {t: 679, title: "Facts versus predictions"}
+  - {t: 743, title: "FAQ"}
 ---
 
 Data centres for artificial intelligence need enormous amounts of electricity. SpaceX's answer is to move them into orbit. In January 2026 the company asked the US Federal Communications Commission (FCC) for permission to launch up to **one million satellites** that would work as orbital data centres. On 25 November 2026 the FCC said yes, with conditions.
