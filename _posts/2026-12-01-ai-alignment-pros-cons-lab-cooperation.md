@@ -25,6 +25,18 @@ faq:
     answer: "It is the idea, proposed by Anthropic’s Dario Amodei and taken up by OpenAI, that the most capable AI systems should only advance as fast as safety, security and alignment techniques allow, for example by blocking training or deployment of models above certain capability thresholds until safeguards are shown to work."
   - question: "Are the AI labs working together on safety?"
     answer: "Partly. CNBC reported in September 2026 that OpenAI, Anthropic and Google were discussing cooperation, and The Verge, citing The Information, reported plans for a joint ‘Standards Authority for Frontier AI’ that could launch by early 2027. In public, however, the labs published separate proposals in late November 2026 that differ on metrics and mechanisms."
+audio: /assets/audio/ai-alignment-pros-cons-lab-cooperation.mp3
+audio_voice: Ryan
+audio_duration: "14:45"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 65, title: "The short version"}
+  - {t: 146, title: "Who said it"}
+  - {t: 241, title: "The essays behind the quote"}
+  - {t: 484, title: "The cons"}
+  - {t: 587, title: "The broader debate"}
+  - {t: 722, title: "FAQ"}
+  - {t: 806, title: "What we could not verify"}
 ---
 
 At the end of November 2026, Anthropic and OpenAI published competing essays within hours of each other, both calling for limits on how fast the most capable AI systems advance. A few days earlier, a former Anthropic employee had published an open letter arguing that the labs' distrust of each other is itself a safety problem. On 2 December, OpenClaw creator Peter Steinberger shared its central passage on X.
