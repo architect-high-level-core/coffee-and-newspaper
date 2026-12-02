@@ -23,6 +23,17 @@ faq:
     answer: "In the 2024 Expert Survey on Progress in AI by AI Impacts, published in September 2026, 1,580 researchers gave a median 10% and a mean 18% chance that future AI causes human extinction or similarly permanent and severe disempowerment. In the 2022 Existential Risk Persuasion Tournament, the median superforecaster put AI-caused extinction by 2100 at 0.38%, compared with 3% for domain experts."
   - question: "Are these clocks scientific measurements?"
     answer: "No. Both clocks are expert judgements expressed as a metaphor. They are useful for communication and agenda-setting, but they have no measurement scale, cannot be tested against outcomes, and depend on the people who set them."
+audio: /assets/audio/ai-doomsday-clock-risk-measures-p-doom.mp3
+audio_voice: Andrew
+audio_duration: "12:40"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 60, title: "The short version"}
+  - {t: 132, title: "The original"}
+  - {t: 248, title: "The AI-only version"}
+  - {t: 343, title: "Asking the experts"}
+  - {t: 520, title: "Why these measures are limited"}
+  - {t: 651, title: "FAQ"}
 ---
 
 Since 1947 the Bulletin of the Atomic Scientists has expressed the danger of global catastrophe as a time on a clock: the closer to midnight, the closer humanity is to disaster. Artificial intelligence now features in its annual statement, and other organisations have started their own AI versions. So is there a "Doomsday Clock for AI"? There are several, and they mean quite different things.
