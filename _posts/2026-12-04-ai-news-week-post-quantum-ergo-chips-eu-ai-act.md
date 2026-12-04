@@ -12,6 +12,18 @@ image_credit: "Photo: Victor Grigas, “Wikimedia Foundation Servers-8055 35” 
 image_license: "CC BY-SA 3.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
 image_description: "Server racks of the Wikimedia Foundation, photographed in 2012. The picture stands symbolically for the computing infrastructure, chips and encryption that dominated this week's AI news. It does not show any of the companies, products or people mentioned in this post."
+audio: /assets/audio/ai-news-week-post-quantum-ergo-chips-eu-ai-act.mp3
+audio_voice: Andrew
+audio_duration: "14:11"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 53, title: "The short version"}
+  - {t: 148, title: "Key terms in plain English"}
+  - {t: 217, title: "AI pushes the post-quantum deadline…"}
+  - {t: 336, title: "Amazon releases Ergo, its first…"}
+  - {t: 444, title: "Washington tightens its grip on AI chips"}
+  - {t: 561, title: "Chinese tech giants turn to domestic…"}
+  - {t: 625, title: "EU AI Act"}
 ---
 
 This week's AI news was less about flashy chatbots and more about the foundations underneath them: the encryption that protects the internet, the chips that train models, the rules that limit what AI may produce, and who gets to run powerful models on their own hardware.
