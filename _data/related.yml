@@ -14,7 +14,7 @@ _posts/2026-10-12-ai-how-to-books-assistants-agents.md:
 _posts/2026-10-13-ai-world-report-google-microsoft-europe-china-japan.md:
 - _posts/2026-11-07-moonshot-europe-gpu-rental.md
 - _posts/2026-11-10-ai-chips-data-centers-europe-japan.md
-- _posts/2026-11-25-ai-regulation-eu-us-ai-act-preemption.md
+- _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
 _posts/2026-10-14-ai-news-reddit-gemini-argon-safety-price-war.md:
 - _posts/2026-10-29-ai-user-numbers-big-tech.md
 - _posts/2026-11-14-nonprofits-lawsuit-freeze-frontier-ai.md
@@ -176,13 +176,13 @@ _posts/2026-11-07-brockman-ai-health-leap.md:
 - _posts/2026-10-27-ai-tech-news-roundup.md
 - _posts/2026-10-12-ai-how-to-books-assistants-agents.md
 _posts/2026-11-07-moonshot-europe-gpu-rental.md:
+- _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
 - _posts/2026-10-13-ai-world-report-google-microsoft-europe-china-japan.md
 - _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
-- _posts/2026-11-08-china-ai-stock-selloff-us-market.md
 _posts/2026-11-08-china-ai-stock-selloff-us-market.md:
 - _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
+- _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
 - _posts/2026-11-07-moonshot-europe-gpu-rental.md
-- _posts/2026-11-17-lisa-su-amd-portrait.md
 _posts/2026-11-09-decomp-dev-sunset-ai-game-decompilation.md:
 - _posts/2026-10-31-ai-terms-reverse-engineering-games.md
 - _posts/2026-12-02-ai-reverse-engineering-rea-gta-6-copyright-law.md
@@ -249,8 +249,8 @@ _posts/2026-11-18-ai-oddities-72-eggs-python-toilet-floppy-chatbot.md:
 - _posts/2026-11-24-ai-news-week-claude-ship-shirudo-deepmind-quantum.md
 _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md:
 - _posts/2026-11-08-china-ai-stock-selloff-us-market.md
+- _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
 - _posts/2026-11-11-qwen-3-8-max-qwen4-preview.md
-- _posts/2026-11-07-moonshot-europe-gpu-rental.md
 _posts/2026-11-18-eu-dublin-ai-summit-leaders-hinton-mensch.md:
 - _posts/2026-11-11-ai-energy-data-centers-europe-power.md
 - _posts/2026-11-10-ai-chips-data-centers-europe-japan.md
@@ -297,7 +297,7 @@ _posts/2026-11-25-ai-chips-data-center-energy-demand-iea.md:
 - _posts/2026-11-25-nvidia-reinstates-jensen-huang-ceo-board-reversal.md
 _posts/2026-11-25-ai-regulation-eu-us-ai-act-preemption.md:
 - _posts/2026-11-14-nonprofits-lawsuit-freeze-frontier-ai.md
-- _posts/2026-10-13-ai-world-report-google-microsoft-europe-china-japan.md
+- _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
 - _posts/2026-11-06-ai-capex-voter-backlash-flashprove.md
 _posts/2026-11-25-ai-tools-architecture-planning-offices-2026.md:
 - _posts/2026-10-10-ai-in-cad-rea-autocad-revit-archicad.md
@@ -367,3 +367,7 @@ _posts/2026-12-02-ai-reverse-engineering-rea-gta-6-copyright-law.md:
 - _posts/2026-10-31-ai-terms-reverse-engineering-games.md
 - _posts/2026-11-09-decomp-dev-sunset-ai-game-decompilation.md
 - _posts/2026-10-22-ai-fan-rebuilds-old-games-bioware.md
+_posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md:
+- _posts/2026-11-07-moonshot-europe-gpu-rental.md
+- _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
+- _posts/2026-11-08-china-ai-stock-selloff-us-market.md
