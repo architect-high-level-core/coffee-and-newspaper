@@ -26,18 +26,18 @@ faq:
   - question: "Is this legal advice?"
     answer: "No. This article explains public documents and general legal principles. Whether a specific project is lawful depends on the facts and the country. Anyone planning to publish a decompilation, a port or a commercial product should talk to a lawyer who knows software and copyright law."
 audio: /assets/audio/ai-reverse-engineering-rea-gta-6-copyright-law.mp3
-audio_voice: Guy
-audio_duration: "18:05"
+audio_voice: Andrew
+audio_duration: "17:57"
 audio_chapters:
   - {t: 0, title: "Intro"}
-  - {t: 92, title: "The short version"}
-  - {t: 176, title: "Key terms in plain English"}
-  - {t: 241, title: "What REA is, and what it says about…"}
+  - {t: 91, title: "The short version"}
+  - {t: 177, title: "Key terms in plain English"}
+  - {t: 239, title: "What REA is, and what it says about…"}
   - {t: 338, title: "GTA 6: launch, leaks and AI-assisted…"}
-  - {t: 584, title: "What the law says"}
-  - {t: 795, title: "Clean-room design in the age of AI…"}
-  - {t: 912, title: "FAQ"}
-  - {t: 1016, title: "What we could not verify"}
+  - {t: 586, title: "What the law says"}
+  - {t: 860, title: "Facts versus predictions"}
+  - {t: 920, title: "FAQ"}
+  - {t: 1013, title: "What we could not verify"}
 ---
 
 AI agents have made reverse engineering fast. Tasks that once took a skilled person weeks, such as reading a compiled program, naming its functions, translating it to another platform and testing the result, can now be handed to an agent that works through them in hours or days. Two stories from the last few weeks show what that means in practice: the open-source toolkit **REA** keeps growing, and the leak of **Grand Theft Auto VI** console builds led to a burst of AI-assisted PC ports that the publisher is now taking down.
