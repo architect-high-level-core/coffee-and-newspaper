@@ -12,6 +12,17 @@ image_credit: "Photo: Wolfy13399, “Power lines Beauceville” (2024), CC BY 4.
 image_license: "CC BY 4.0"
 image_license_url: "https://creativecommons.org/licenses/by/4.0/"
 image_description: "Power lines feeding the substation in Beauceville, Quebec, Canada. The picture stands symbolically for the electricity grids that AI data centres depend on. It does not show any facility, company or grid operator mentioned in this post."
+audio: /assets/audio/ai-data-centres-electricity-grid-limits.mp3
+audio_voice: Andrew
+audio_duration: "11:55"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 41, title: "The short version"}
+  - {t: 177, title: "The big numbers"}
+  - {t: 320, title: "Sweden presses pause on large grid…"}
+  - {t: 411, title: "Texas: a gas plant for one data centre"}
+  - {t: 500, title: "Europe and the UK"}
+  - {t: 654, title: "FAQ"}
 ---
 
 Artificial intelligence runs on chips, but chips run on electricity. In the first days of December 2026, three unrelated news items from Sweden, Texas and the United Kingdom showed the same thing: the limiting factor for new AI data centres is increasingly the power grid, not the hardware.
