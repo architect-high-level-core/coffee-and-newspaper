@@ -201,12 +201,12 @@ _posts/2026-11-10-japan-2nm-chip-fabs-rapidus.md:
 - _posts/2026-10-29-industrial-ai-applications.md
 _posts/2026-11-10-tesla-project-crystal-sun-solar.md:
 - _posts/2026-11-17-data-centers-in-space-launch-costs.md
+- _posts/2026-12-05-ai-data-centres-electricity-grid-limits.md
 - _posts/2026-10-29-industrial-ai-applications.md
-- _posts/2026-11-28-spacex-million-satellites-orbital-data-centers-science.md
 _posts/2026-11-11-ai-energy-data-centers-europe-power.md:
 - _posts/2026-11-25-ai-chips-data-center-energy-demand-iea.md
 - _posts/2026-11-10-ai-chips-data-centers-europe-japan.md
-- _posts/2026-11-17-data-centers-in-space-launch-costs.md
+- _posts/2026-12-05-ai-data-centres-electricity-grid-limits.md
 _posts/2026-11-11-claude-fable-5-2-review-berman.md:
 - _posts/2026-11-18-openai-gpt-6-2-astra-vs-anthropic-claude-fable-5-2.md
 - _posts/2026-11-11-qwen-3-8-max-qwen4-preview.md
@@ -293,8 +293,8 @@ _posts/2026-11-25-african-ai-models-inkubalm-natlas-masakhane.md:
 - _posts/2026-11-10-ai-chips-data-centers-europe-japan.md
 _posts/2026-11-25-ai-chips-data-center-energy-demand-iea.md:
 - _posts/2026-11-11-ai-energy-data-centers-europe-power.md
+- _posts/2026-12-05-ai-data-centres-electricity-grid-limits.md
 - _posts/2026-11-28-spacex-million-satellites-orbital-data-centers-science.md
-- _posts/2026-11-25-nvidia-reinstates-jensen-huang-ceo-board-reversal.md
 _posts/2026-11-25-ai-regulation-eu-us-ai-act-preemption.md:
 - _posts/2026-11-14-nonprofits-lawsuit-freeze-frontier-ai.md
 - _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
@@ -371,3 +371,7 @@ _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md:
 - _posts/2026-11-07-moonshot-europe-gpu-rental.md
 - _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
 - _posts/2026-11-08-china-ai-stock-selloff-us-market.md
+_posts/2026-12-05-ai-data-centres-electricity-grid-limits.md:
+- _posts/2026-11-11-ai-energy-data-centers-europe-power.md
+- _posts/2026-11-25-ai-chips-data-center-energy-demand-iea.md
+- _posts/2026-11-10-ai-chips-data-centers-europe-japan.md
