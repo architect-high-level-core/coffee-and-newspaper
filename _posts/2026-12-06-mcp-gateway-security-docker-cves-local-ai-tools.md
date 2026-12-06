@@ -12,6 +12,17 @@ image_credit: "Photo: Dsimic, “19-inch rackmount Ethernet switches and patch p
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 image_description: "A small network rack with patch panels and switches, connected by neatly bundled cables. It stands symbolically for a gateway that routes connections in one controlled place. It does not show Docker, any MCP software or any system mentioned in this post."
+audio: /assets/audio/mcp-gateway-security-docker-cves-local-ai-tools.mp3
+audio_voice: Andrew
+audio_duration: "11:27"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 61, title: "The short version"}
+  - {t: 137, title: "Key terms in plain English"}
+  - {t: 251, title: "Bug 1: no password on the front door…"}
+  - {t: 349, title: "Bug 2: anyone could rearrange the tools…"}
+  - {t: 424, title: "Why this matters beyond Docker"}
+  - {t: 513, title: "A practical checklist for local MCP…"}
 ---
 
 More and more people let AI assistants operate real software on their own computers: file systems, browsers, databases, even CAD programs. The standard plumbing for this is the **Model Context Protocol (MCP)**, and a popular way to manage many MCP connections at once is an **MCP gateway**.
