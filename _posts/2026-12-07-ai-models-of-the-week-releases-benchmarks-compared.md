@@ -12,6 +12,19 @@ image_credit: "Photo: BalticServers.com, “BalticServers data center”, CC BY-
 image_license: "CC BY-SA 3.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
 image_description: "A server room of the hosting company BalticServers with rows of racks. It stands symbolically for the computing infrastructure on which AI models are trained and run. It does not show any of the models, companies or data centres mentioned in this post."
+audio: /assets/audio/ai-models-of-the-week-releases-benchmarks-compared.mp3
+audio_voice: Andrew
+audio_duration: "14:37"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 55, title: "The short version"}
+  - {t: 134, title: "Key terms in plain English"}
+  - {t: 225, title: "Qwen4-35B-A3B"}
+  - {t: 337, title: "MiniMax M4"}
+  - {t: 476, title: "Google: Gemini 4 Live for voice…"}
+  - {t: 591, title: "Ai2 Molmo 3"}
+  - {t: 662, title: "Small models for phones"}
+  - {t: 770, title: "How to read this week's benchmark…"}
 ---
 
 Some weeks in AI are quiet. The first week of December 2026 was not. Between 30 November and 7 December, dozens of new models appeared – one public tracker, LLM Reference, already lists 55 releases for December. Most of them are small or specialised. A handful are worth knowing about, and a striking number of them come with **open weights**.
