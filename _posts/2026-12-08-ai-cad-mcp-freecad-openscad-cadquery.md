@@ -12,6 +12,18 @@ image_credit: "Screenshot: MarinSile, “FreeCAD wiki Arch”, CC BY-SA 4.0, via
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 image_description: "A screenshot of the open-source CAD program FreeCAD with its Arch (architecture) workbench and a Croatian-language interface. The model shows a building detail with floors, a balcony and dimensions. At the bottom is the Python console – the same scripting interface that AI bridge tools use to control FreeCAD. The screenshot was not made with any of the AI tools in this post."
+audio: /assets/audio/ai-cad-mcp-freecad-openscad-cadquery.mp3
+audio_voice: Andrew
+audio_duration: "14:26"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 50, title: "The short version"}
+  - {t: 138, title: "Key terms in plain English"}
+  - {t: 246, title: "What MCP is and why it matters for CAD"}
+  - {t: 313, title: "Which open-source MCP servers exist for…"}
+  - {t: 519, title: "How a local setup works"}
+  - {t: 598, title: "DXF and DWG"}
+  - {t: 745, title: "Security"}
 ---
 
 For decades, CAD software was something you operated with a mouse, a keyboard and a lot of patience. A new kind of connector is changing that. With the **Model Context Protocol (MCP)**, an AI assistant can talk to a CAD program on your own computer: create a part, change a dimension, export a file, render a preview.
