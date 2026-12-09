@@ -12,6 +12,20 @@ image_credit: "Photo: Watty62, “Card Filing Cabinet”, CC BY-SA 4.0, via Wiki
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 image_description: "A card filing cabinet with many small drawers, photographed at a hack event. The Interoperable Context letter itself names ledgers, filing cabinets, documents and databases as earlier ways of storing context; the photo is used here as a symbol and has no connection to any of the companies mentioned."
+audio: /assets/audio/interoperable-context-openai-microsoft-nvidia-notion-mcp-agents-md-skills.mp3
+audio_voice: Andrew
+audio_duration: "17:26"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 61, title: "The short version"}
+  - {t: 132, title: "Key terms in plain English"}
+  - {t: 214, title: "What the letter actually says"}
+  - {t: 319, title: "How the press reported it"}
+  - {t: 389, title: "The four standards the letter names"}
+  - {t: 634, title: "What this means for local AI tools"}
+  - {t: 805, title: "Open questions and criticism"}
+  - {t: 870, title: "What we could not verify"}
+  - {t: 931, title: "FAQ"}
 ---
 
 When you switch from one AI assistant to another today, you usually leave a lot behind: the instructions you wrote, the "skills" you taught it, the tools you connected, the documents it produced. On **7 December 2026**, OpenAI, Microsoft, Nvidia and Notion published a short public letter that promises to change this. They call the idea **"interoperable context"**.
