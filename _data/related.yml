@@ -6,11 +6,11 @@ _posts/2026-10-10-ai-in-cad-rea-autocad-revit-archicad.md:
 _posts/2026-10-11-ai-humanizers-detectors-watermarks.md:
 - _posts/2026-10-31-ai-terms-reverse-engineering-games.md
 - _posts/2026-12-09-interoperable-context-openai-microsoft-nvidia-notion-mcp-agents-md-skills.md
-- _posts/2026-12-03-ai-copyright-lawsuits-raw-story-openai-nyt-anthropic-meta-getty-gema.md
+- _posts/2026-12-04-openai-math-exotic-4-sphere-poincare-lean.md
 _posts/2026-10-12-ai-how-to-books-assistants-agents.md:
 - _posts/2026-10-29-ai-influencers-and-sources.md
 - _posts/2026-10-13-ai-world-report-google-microsoft-europe-china-japan.md
-- _posts/2026-11-07-brockman-ai-health-leap.md
+- _posts/2026-11-10-ai-trends-jobs-safety-software-factory.md
 _posts/2026-10-13-ai-world-report-google-microsoft-europe-china-japan.md:
 - _posts/2026-11-07-moonshot-europe-gpu-rental.md
 - _posts/2026-11-10-ai-chips-data-centers-europe-japan.md
@@ -36,9 +36,9 @@ _posts/2026-10-18-dripcouncil-basementboys-openclaw.md:
 - _posts/2026-10-16-ai-agents-rules-tools-news.md
 - _posts/2026-10-26-ai-agents-phone-sms-chat-email.md
 _posts/2026-10-18-openclaw-3d-printer-raspberry-pi.md:
-- _posts/2026-12-07-running-ai-outside-your-pc-home-servers-macs-steam-machine-dgx-spark.md
 - _posts/2026-11-27-openclaw-tips-control-ui-sessions-soul-files.md
 - _posts/2026-11-18-openclaw-new-features-x-posts.md
+- _posts/2026-11-04-particle-1-openclaw-plugins.md
 _posts/2026-10-18-openclaw-small-business-podcast.md:
 - _posts/2026-11-04-particle-1-openclaw-plugins.md
 - _posts/2026-11-27-openclaw-tips-control-ui-sessions-soul-files.md
@@ -297,8 +297,8 @@ _posts/2026-11-25-ai-chips-data-center-energy-demand-iea.md:
 - _posts/2026-11-28-spacex-million-satellites-orbital-data-centers-science.md
 _posts/2026-11-25-ai-regulation-eu-us-ai-act-preemption.md:
 - _posts/2026-11-14-nonprofits-lawsuit-freeze-frontier-ai.md
-- _posts/2026-11-06-ai-capex-voter-backlash-flashprove.md
 - _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
+- _posts/2026-11-06-ai-capex-voter-backlash-flashprove.md
 _posts/2026-11-25-ai-tools-architecture-planning-offices-2026.md:
 - _posts/2026-10-10-ai-in-cad-rea-autocad-revit-archicad.md
 - _posts/2026-11-30-ai-2d-drafting-mcp-dxf-dwg-paper-space-open-tools.md
@@ -383,6 +383,10 @@ _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md:
 - _posts/2026-11-07-moonshot-europe-gpu-rental.md
 - _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
 - _posts/2026-11-08-china-ai-stock-selloff-us-market.md
+_posts/2026-12-04-openai-math-exotic-4-sphere-poincare-lean.md:
+- _posts/2026-10-27-ai-tech-news-roundup.md
+- _posts/2026-11-24-ai-news-week-claude-ship-shirudo-deepmind-quantum.md
+- _posts/2026-11-06-ai-capex-voter-backlash-flashprove.md
 _posts/2026-12-05-ai-content-social-media-streaming-tidal-spotify-youtube-meta-tiktok-china-eu.md:
 - _posts/2026-10-13-ai-world-report-google-microsoft-europe-china-japan.md
 - _posts/2026-12-02-ai-vs-ai-job-applications-hiring-hidden-prompts-deepfakes-eu-ai-act.md
