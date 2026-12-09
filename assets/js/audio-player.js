@@ -39,6 +39,9 @@
         seek = box.querySelector(".ap-seek"), cur = box.querySelector("[data-ap-cur]"),
         durEl = box.querySelector("[data-ap-dur]");
     var known = parse(box.getAttribute("data-dur")), pending = null, dragging = false;
+    /* labels (the German player on posts with audio_de sets data-l-*; default English) */
+    var lPlay = box.getAttribute("data-l-play") || "Play audio", lPause = box.getAttribute("data-l-pause") || "Pause audio",
+        lOf = box.getAttribute("data-l-of") || "of", langBtn = box.querySelector(".ap-lang");
     track(audio);
     function dur() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : known; }
     /* ----- chapters (only when the post has audio_chapters) ----- */
@@ -111,18 +114,19 @@
       seek.style.setProperty("--p", (p * 100).toFixed(2) + "%");
       cur.textContent = fmt(t);
       durEl.textContent = fmt(d);
-      seek.setAttribute("aria-valuetext", fmt(t) + " of " + fmt(d));
+      seek.setAttribute("aria-valuetext", fmt(t) + " " + lOf + " " + fmt(d));
     }
     function setState() {
       var playing = !audio.paused && !audio.ended;
       box.setAttribute("data-state", playing ? "playing" : "paused");
-      btn.setAttribute("aria-label", playing ? "Pause audio" : "Play audio");
+      btn.setAttribute("aria-label", playing ? lPause : lPlay);
       btn.setAttribute("aria-pressed", playing ? "true" : "false");
     }
     btn.addEventListener("click", function () {
       if (audio.paused || audio.ended) { media(box.getAttribute("data-title"), audio); var pr = audio.play(); if (pr && pr.catch) pr.catch(function () { setState(); }); }
       else audio.pause();
     });
+    if (langBtn) langBtn.addEventListener("click", function () { btn.click(); });
     if (back) back.addEventListener("click", function () {
       var t = pending !== null ? pending : (audio.currentTime || 0);
       seekTo(Math.max(0, t - 10));
