@@ -10,7 +10,7 @@ _posts/2026-10-11-ai-humanizers-detectors-watermarks.md:
 _posts/2026-10-12-ai-how-to-books-assistants-agents.md:
 - _posts/2026-10-29-ai-influencers-and-sources.md
 - _posts/2026-10-13-ai-world-report-google-microsoft-europe-china-japan.md
-- _posts/2026-11-10-ai-trends-jobs-safety-software-factory.md
+- _posts/2026-11-07-brockman-ai-health-leap.md
 _posts/2026-10-13-ai-world-report-google-microsoft-europe-china-japan.md:
 - _posts/2026-11-07-moonshot-europe-gpu-rental.md
 - _posts/2026-11-10-ai-chips-data-centers-europe-japan.md
@@ -36,9 +36,9 @@ _posts/2026-10-18-dripcouncil-basementboys-openclaw.md:
 - _posts/2026-10-16-ai-agents-rules-tools-news.md
 - _posts/2026-10-26-ai-agents-phone-sms-chat-email.md
 _posts/2026-10-18-openclaw-3d-printer-raspberry-pi.md:
+- _posts/2026-12-07-running-ai-outside-your-pc-home-servers-macs-steam-machine-dgx-spark.md
 - _posts/2026-11-27-openclaw-tips-control-ui-sessions-soul-files.md
 - _posts/2026-11-18-openclaw-new-features-x-posts.md
-- _posts/2026-11-04-particle-1-openclaw-plugins.md
 _posts/2026-10-18-openclaw-small-business-podcast.md:
 - _posts/2026-11-04-particle-1-openclaw-plugins.md
 - _posts/2026-11-27-openclaw-tips-control-ui-sessions-soul-files.md
@@ -110,7 +110,7 @@ _posts/2026-10-29-deepseek-latest-news.md:
 _posts/2026-10-29-industrial-ai-applications.md:
 - _posts/2026-11-10-japan-2nm-chip-fabs-rapidus.md
 - _posts/2026-11-25-gemini-robotics-2-5-mercedes-apptronik-apollo.md
-- _posts/2026-11-10-tesla-project-crystal-sun-solar.md
+- _posts/2026-12-10-china-chips-mainland-production-nvidia-border.md
 _posts/2026-10-30-ai-agent-escape-delaware-copilot-fusion.md:
 - _posts/2026-10-27-ai-tech-news-roundup.md
 - _posts/2026-10-29-deepseek-latest-news.md
@@ -165,8 +165,8 @@ _posts/2026-11-04-midterms-2026-ai-predictions.md:
 - _posts/2026-11-10-ai-trends-jobs-safety-software-factory.md
 _posts/2026-11-04-particle-1-openclaw-plugins.md:
 - _posts/2026-10-18-openclaw-small-business-podcast.md
+- _posts/2026-12-10-china-ai-new-products-2027-models-agents-glasses-robots-news-sites.md
 - _posts/2026-10-31-ai-terms-reverse-engineering-games.md
-- _posts/2026-10-23-deepseek-v4-1-flash-india-japan-models.md
 _posts/2026-11-06-ai-capex-voter-backlash-flashprove.md:
 - _posts/2026-10-27-ai-tech-news-roundup.md
 - _posts/2026-11-01-prompting-google-ai-agents-game-testing.md
@@ -176,13 +176,13 @@ _posts/2026-11-07-brockman-ai-health-leap.md:
 - _posts/2026-10-27-ai-tech-news-roundup.md
 - _posts/2026-10-12-ai-how-to-books-assistants-agents.md
 _posts/2026-11-07-moonshot-europe-gpu-rental.md:
+- _posts/2026-12-10-china-chips-mainland-production-nvidia-border.md
 - _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
 - _posts/2026-10-13-ai-world-report-google-microsoft-europe-china-japan.md
-- _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
 _posts/2026-11-08-china-ai-stock-selloff-us-market.md:
+- _posts/2026-12-10-china-chips-mainland-production-nvidia-border.md
 - _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
 - _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
-- _posts/2026-11-07-moonshot-europe-gpu-rental.md
 _posts/2026-11-09-decomp-dev-sunset-ai-game-decompilation.md:
 - _posts/2026-10-31-ai-terms-reverse-engineering-games.md
 - _posts/2026-12-02-ai-reverse-engineering-rea-gta-6-copyright-law.md
@@ -242,15 +242,15 @@ _posts/2026-11-17-data-centers-in-space-launch-costs.md:
 _posts/2026-11-17-lisa-su-amd-portrait.md:
 - _posts/2026-11-25-nvidia-reinstates-jensen-huang-ceo-board-reversal.md
 - _posts/2026-11-17-colette-kress-nvidia-interim-ceo-bring-back-jensen.md
-- _posts/2026-11-10-japan-2nm-chip-fabs-rapidus.md
+- _posts/2026-12-10-china-chips-mainland-production-nvidia-border.md
 _posts/2026-11-18-ai-oddities-72-eggs-python-toilet-floppy-chatbot.md:
 - _posts/2026-11-16-anthropic-ipo-explained-ant-nasdaq.md
 - _posts/2026-11-11-claude-fable-5-2-review-berman.md
 - _posts/2026-11-24-ai-news-week-claude-ship-shirudo-deepmind-quantum.md
 _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md:
+- _posts/2026-12-10-china-chips-mainland-production-nvidia-border.md
+- _posts/2026-12-10-china-ai-new-products-2027-models-agents-glasses-robots-news-sites.md
 - _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
-- _posts/2026-11-08-china-ai-stock-selloff-us-market.md
-- _posts/2026-11-11-qwen-3-8-max-qwen4-preview.md
 _posts/2026-11-18-eu-dublin-ai-summit-leaders-hinton-mensch.md:
 - _posts/2026-11-11-ai-energy-data-centers-europe-power.md
 - _posts/2026-11-10-ai-chips-data-centers-europe-japan.md
@@ -294,7 +294,7 @@ _posts/2026-11-25-african-ai-models-inkubalm-natlas-masakhane.md:
 _posts/2026-11-25-ai-chips-data-center-energy-demand-iea.md:
 - _posts/2026-11-11-ai-energy-data-centers-europe-power.md
 - _posts/2026-12-05-ai-data-centres-electricity-grid-limits.md
-- _posts/2026-11-28-spacex-million-satellites-orbital-data-centers-science.md
+- _posts/2026-12-10-china-chips-mainland-production-nvidia-border.md
 _posts/2026-11-25-ai-regulation-eu-us-ai-act-preemption.md:
 - _posts/2026-11-14-nonprofits-lawsuit-freeze-frontier-ai.md
 - _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
@@ -380,9 +380,9 @@ _posts/2026-12-03-ai-copyright-lawsuits-raw-story-openai-nyt-anthropic-meta-gett
 - _posts/2026-12-02-ai-reverse-engineering-rea-gta-6-copyright-law.md
 - _posts/2026-11-14-nonprofits-lawsuit-freeze-frontier-ai.md
 _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md:
+- _posts/2026-12-10-china-chips-mainland-production-nvidia-border.md
 - _posts/2026-11-07-moonshot-europe-gpu-rental.md
 - _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
-- _posts/2026-11-08-china-ai-stock-selloff-us-market.md
 _posts/2026-12-04-openai-math-exotic-4-sphere-poincare-lean.md:
 - _posts/2026-10-27-ai-tech-news-roundup.md
 - _posts/2026-11-24-ai-news-week-claude-ship-shirudo-deepmind-quantum.md
@@ -405,8 +405,8 @@ _posts/2026-12-06-mcp-gateway-security-docker-cves-local-ai-tools.md:
 - _posts/2026-12-08-ai-cad-mcp-freecad-openscad-cadquery.md
 _posts/2026-12-07-ai-models-of-the-week-releases-benchmarks-compared.md:
 - _posts/2026-11-29-new-ai-models-week-niji-8-magi-2-lingsante-ming-image.md
+- _posts/2026-12-10-china-ai-new-products-2027-models-agents-glasses-robots-news-sites.md
 - _posts/2026-11-18-openai-gpt-6-2-astra-vs-anthropic-claude-fable-5-2.md
-- _posts/2026-11-25-strongest-ai-models-india-sarvam-bharatgen-krutrim.md
 _posts/2026-12-07-running-ai-outside-your-pc-home-servers-macs-steam-machine-dgx-spark.md:
 - _posts/2026-11-28-open-weight-ai-models-local-ai-guide.md
 - _posts/2026-10-27-ai-tech-news-roundup.md
@@ -423,3 +423,11 @@ _posts/2026-12-09-interoperable-context-openai-microsoft-nvidia-notion-mcp-agent
 - _posts/2026-12-08-ai-cad-mcp-freecad-openscad-cadquery.md
 - _posts/2026-11-22-local-mcp-gateways-ai-open-cad-freecad.md
 - _posts/2026-12-06-mcp-gateway-security-docker-cves-local-ai-tools.md
+_posts/2026-12-10-china-ai-new-products-2027-models-agents-glasses-robots-news-sites.md:
+- _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
+- _posts/2026-12-07-ai-models-of-the-week-releases-benchmarks-compared.md
+- _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
+_posts/2026-12-10-china-chips-mainland-production-nvidia-border.md:
+- _posts/2026-12-04-ai-news-week-post-quantum-ergo-chips-eu-ai-act.md
+- _posts/2026-11-08-china-ai-stock-selloff-us-market.md
+- _posts/2026-11-18-china-ai-distillation-compute-squeeze-shenzhen.md
