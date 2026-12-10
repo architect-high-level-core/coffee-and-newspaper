@@ -26,6 +26,20 @@ audio_chapters:
   - {t: 805, title: "Open questions and criticism"}
   - {t: 870, title: "What we could not verify"}
   - {t: 931, title: "FAQ"}
+audio_de: /assets/audio/interoperable-context-openai-microsoft-nvidia-notion-mcp-agents-md-skills-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "20:35"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 76, title: "Die Kurzfassung"}
+  - {t: 162, title: "Wichtige Begriffe einfach erklärt"}
+  - {t: 262, title: "Was der Brief tatsächlich sagt"}
+  - {t: 394, title: "Wie die Presse darüber berichtete"}
+  - {t: 473, title: "Die vier Standards, die der Brief nennt"}
+  - {t: 728, title: "Was das für lokale KI-Werkzeuge bedeutet"}
+  - {t: 927, title: "Offene Fragen und Kritik"}
+  - {t: 1001, title: "Was wir nicht überprüfen konnten"}
+  - {t: 1083, title: "Häufige Fragen"}
 ---
 
 When you switch from one AI assistant to another today, you usually leave a lot behind: the instructions you wrote, the "skills" you taught it, the tools you connected, the documents it produced. On **7 December 2026**, OpenAI, Microsoft, Nvidia and Notion published a short public letter that promises to change this. They call the idea **"interoperable context"**.
