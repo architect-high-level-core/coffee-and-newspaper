@@ -46,10 +46,10 @@ audio_de_chapters:
   - {t: 0, title: "Einleitung"}
   - {t: 127, title: "Das Wichtigste in Kürze"}
   - {t: 238, title: "Wichtige Begriffe einfach erklärt"}
-  - {t: 355, title: "Was OpenAI am 4"}
+  - {t: 355, title: "Was OpenAI am 4. Dezember angekündigt hat"}
   - {t: 569, title: "Eine 120 Jahre alte Frage"}
   - {t: 705, title: "Was eine exotische Vier-Sphäre ist und…"}
-  - {t: 849, title: "Zwei Lean-Beweise, geprüft am M I T"}
+  - {t: 849, title: "Zwei Lean-Beweise, geprüft am MIT"}
   - {t: 1040, title: "Was Lean beweist und was nicht"}
   - {t: 1269, title: "Ein Jahr KI-Mathematik"}
   - {t: 1585, title: "Die Kontroversen"}
