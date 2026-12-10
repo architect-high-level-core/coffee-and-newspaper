@@ -39,6 +39,20 @@ audio_de_chapters:
   - {t: 2119, title: "Roboter: Humanoide mit Terminen und…"}
   - {t: 2528, title: "Fakten und Vorhersagen"}
   - {t: 2633, title: "Was wir nicht überprüfen konnten"}
+audio: /assets/audio/china-ai-new-products-2027-models-agents-glasses-robots-news-sites.mp3
+audio_voice: Andrew
+audio_duration: "38:28"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 99, title: "The short version"}
+  - {t: 254, title: "Key terms in plain English"}
+  - {t: 367, title: "Where to follow China's AI news"}
+  - {t: 623, title: "Frontier models"}
+  - {t: 1390, title: "Agents, apps and creative tools"}
+  - {t: 1605, title: "Devices: smart glasses"}
+  - {t: 1756, title: "Robots: humanoids with dates and a new…"}
+  - {t: 2092, title: "Facts versus predictions"}
+  - {t: 2185, title: "What we could not verify"}
 ---
 
 For years, the question "What is China doing in AI?" could be answered with one or two names. In December 2026 that no longer works. In the last ten weeks Chinese companies have shipped a multi-trillion-parameter model tuned for Chinese chips, a small model that runs on a laptop, a personal agent from ByteDance, an AI video model that can produce 30-second shots, smart glasses with eye tracking, and humanoid robots with a mass-production date. At the same time, Beijing has announced export controls on certain robots.
