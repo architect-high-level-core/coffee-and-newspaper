@@ -39,6 +39,20 @@ audio_chapters:
   - {t: 846, title: "What Lean does and does not prove"}
   - {t: 1026, title: "A year of AI mathematics"}
   - {t: 1290, title: "The controversies"}
+audio_de: /assets/audio/openai-math-exotic-4-sphere-poincare-lean-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "32:33"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 127, title: "Das Wichtigste in Kürze"}
+  - {t: 238, title: "Wichtige Begriffe einfach erklärt"}
+  - {t: 355, title: "Was OpenAI am 4"}
+  - {t: 569, title: "Eine 120 Jahre alte Frage"}
+  - {t: 705, title: "Was eine exotische Vier-Sphäre ist und…"}
+  - {t: 849, title: "Zwei Lean-Beweise, geprüft am M I T"}
+  - {t: 1040, title: "Was Lean beweist und was nicht"}
+  - {t: 1269, title: "Ein Jahr KI-Mathematik"}
+  - {t: 1585, title: "Die Kontroversen"}
 ---
 
 On 4 December 2026, OpenAI added six new manuscripts to its public mathematics repository and made a remarkable claim: an unreleased internal model had found **exotic four-dimensional spheres**. If correct, this settles the last open case of a family of questions that began with the French mathematician **Henri Poincaré** in 1904. It would mean that the **smooth Poincaré conjecture in dimension four**, one of the most famous open problems in topology, is false.
