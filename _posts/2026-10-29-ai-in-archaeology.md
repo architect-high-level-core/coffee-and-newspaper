@@ -23,6 +23,19 @@ audio_chapters:
   - {t: 1470, title: "Limits, risks and debates"}
   - {t: 1655, title: "Timeline"}
   - {t: 1870, title: "Key takeaways"}
+audio_de: /assets/audio/ai-in-archaeology-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "39:09"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 235, title: "Das Unlesbare lesen"}
+  - {t: 1073, title: "Fundstellen finden"}
+  - {t: 1379, title: "Funde analysieren"}
+  - {t: 1656, title: "Kulturerbe schützen"}
+  - {t: 1796, title: "Grenzen, Risiken und Debatten"}
+  - {t: 2015, title: "Zeitleiste"}
+  - {t: 2185, title: "Was wir nicht überprüfen konnten"}
+  - {t: 2252, title: "Das Wichtigste in Kürze"}
 ---
 
 Archaeology is a science of fragments: burnt scrolls, broken tablets, worn inscriptions, ruins hidden under forest or sand. In the past two years, artificial intelligence (AI) has started to help with all of these. In June 2026, a team read a carbonised Herculaneum scroll from end to end without ever opening it. Google DeepMind's Aeneas helps historians restore and date Latin inscriptions. AI-assisted surveys have almost doubled the number of known figurative Nazca geoglyphs. At the same time, archaeologists are warning loudly about invented "readings", biased data and over-confident chatbots.

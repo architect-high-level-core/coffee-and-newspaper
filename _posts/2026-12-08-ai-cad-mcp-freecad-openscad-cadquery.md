@@ -24,6 +24,20 @@ audio_chapters:
   - {t: 519, title: "How a local setup works"}
   - {t: 598, title: "DXF and DWG"}
   - {t: 745, title: "Security"}
+audio_de: /assets/audio/ai-cad-mcp-freecad-openscad-cadquery-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "17:13"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 58, title: "Die Kurzfassung"}
+  - {t: 160, title: "Wichtige Begriffe einfach erklärt"}
+  - {t: 292, title: "Was MCP ist und warum es für CAD…"}
+  - {t: 369, title: "Welche Open-Source-MCP-Server es für…"}
+  - {t: 604, title: "Wie ein lokales Setup funktioniert"}
+  - {t: 702, title: "DXF und DWG"}
+  - {t: 804, title: "2D-Zeichnungen, Layouts und…"}
+  - {t: 876, title: "Sicherheit"}
+  - {t: 971, title: "Ausblick (Prognose, keine Tatsache)"}
 ---
 
 For decades, CAD software was something you operated with a mouse, a keyboard and a lot of patience. A new kind of connector is changing that. With the **Model Context Protocol (MCP)**, an AI assistant can talk to a CAD program on your own computer: create a part, change a dimension, export a file, render a preview.
