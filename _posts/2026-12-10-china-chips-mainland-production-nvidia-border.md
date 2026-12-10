@@ -23,6 +23,19 @@ faq:
     answer: "For many domestic inference and mid-scale training jobs, Chinese chips are already in commercial use, and software ecosystems such as Huawei's Ascend stack and DeepSeek's DeepInfer are maturing. On single-chip peak performance, high-bandwidth memory and the CUDA software ecosystem, Nvidia still leads. Industry analysts such as Counterpoint Research expect the advanced manufacturing supply gap to last into late 2028. Chinese firms often compensate by clustering many chips and redesigning models around local hardware limits."
   - question: "What is the US policy context in late 2026?"
     answer: "Since 2022 the US has restricted advanced AI chips and chipmaking tools to China. In January 2026 the Trump administration allowed licensed H200 sales to approved Chinese customers under conditions, while Blackwell and newer chips remained barred. On 16 November 2026 the Bureau of Industry and Security issued an interim final rule that also restricts remote access to advanced compute for Chinese end users and tightens diversion controls. China called the remote-access rule an abuse of export controls and threatened countermeasures."
+audio: /assets/audio/china-chips-mainland-production-nvidia-border.mp3
+audio_voice: Andrew
+audio_duration: "35:03"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 69, title: "The short version"}
+  - {t: 273, title: "Key terms in plain English"}
+  - {t: 365, title: "How advanced is mainland production now?"}
+  - {t: 1052, title: "What happened to Nvidia chips at the…"}
+  - {t: 1410, title: "Why did Beijing hold the chips back?"}
+  - {t: 1643, title: "Policy context"}
+  - {t: 1862, title: "What we could not verify"}
+  - {t: 1968, title: "FAQ"}
 audio_de: /assets/audio/china-chips-mainland-production-nvidia-border-de.mp3
 audio_de_voice: Conrad
 audio_de_duration: "39:45"
