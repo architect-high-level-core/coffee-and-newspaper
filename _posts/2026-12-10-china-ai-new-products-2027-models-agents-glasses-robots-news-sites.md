@@ -62,9 +62,10 @@ A note on method: we did not use AI-generated news summaries as evidence. For ev
 
 On 10 December 2026 we opened the front page of each site below and checked that it was online and carried items from December. Where we could only see the front page, we say so. None of these sites is neutral: each has an owner, an audience and, in China, legal constraints on what it can publish. We therefore recommend reading at least one English and one Chinese-language source on any important story.
 
-![A wide street in the Zhongguancun district of Beijing with glass office buildings, a golden twisted sculpture, a footbridge and a city bus](/assets/img/2026-12-10-china-ai-new-products-2027-zhongguancun.jpg)
-
-*Photo: N509FZ, “Zhongguancun Street from Haidian Huangzhuang North (20201214123508)” (14 December 2020), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zhongguancun_Street_from_Haidian_Huangzhuang_North_(20201214123508).jpg). Zhongguancun in north-west Beijing is the city's best-known technology district. The photo is a street view from 2020 and shows no company mentioned here.*
+<figure class="header">
+  <img class="header" src="/assets/img/2026-12-10-china-ai-new-products-2027-zhongguancun.jpg" alt="A wide street in the Zhongguancun district of Beijing with glass office buildings, a golden twisted sculpture, a footbridge and a city bus" loading="lazy" decoding="async">
+  <figcaption>Photo: N509FZ, “Zhongguancun Street from Haidian Huangzhuang North (20201214123508)” (14 December 2020), <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Zhongguancun_Street_from_Haidian_Huangzhuang_North_(20201214123508).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>. Zhongguancun in north-west Beijing is the city's best-known technology district. The photo is a street view from 2020 and shows no company mentioned here.</figcaption>
+</figure>
 
 **In English**
 
@@ -92,9 +93,10 @@ On 10 December 2026 we opened the front page of each site below and checked that
 
 ## Frontier models: a crowded top tier
 
-![A wide view across the Qiantang River in Hangzhou with high-rise buildings on both banks under a blue sky](/assets/img/2026-12-10-china-ai-new-products-2027-hangzhou.jpg)
-
-*Photo: Windmemories, “20260802 Qiantang River in Hangzhou” (2 August 2026), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20260802_Qiantang_River_in_Hangzhou.jpg). Hangzhou is home to several Chinese AI and tech companies. The photo is a general city view and shows no specific company.*
+<figure class="header">
+  <img class="header" src="/assets/img/2026-12-10-china-ai-new-products-2027-hangzhou.jpg" alt="A wide view across the Qiantang River in Hangzhou with high-rise buildings on both banks under a blue sky" loading="lazy" decoding="async">
+  <figcaption>Photo: Windmemories, “20260802 Qiantang River in Hangzhou” (2 August 2026), <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:20260802_Qiantang_River_in_Hangzhou.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>. Hangzhou is home to several Chinese AI and tech companies. The photo is a general city view and shows no specific company.</figcaption>
+</figure>
 
 On the independent Artificial Analysis Intelligence Index (version 5.0.2, pages read on 10 December), the Chinese models rank as follows: **MiniMax-M4 47, Kimi K3.1 Pro 47, Qwen4-Max 43, GLM-5.4 42, Step 5 40**. The leading US model on the same index, Anthropic's Claude Fable 5.2, scores 65. That is a **fact about one benchmark mix**, and the index measures the models as Artificial Analysis tested them, not as each company advertises them.
 
@@ -178,9 +180,10 @@ IT Home reported the 27 October launch: from 3,699 yuan, a 12-megapixel camera t
 
 ## Robots: humanoids with dates and a new export rule
 
-![A silver and black Unitree G1 humanoid robot with a glowing blue face panel standing on a patterned carpet](/assets/img/2026-12-10-china-ai-new-products-2027-unitree-g1.jpg)
-
-*Photo: Sayanesy, “Unitree G1” (18 November 2024, shown at a drone expo according to the Commons description), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg) (cropped). The G1 is Unitree's small humanoid robot; Unitree is one of the world's leading humanoid makers by shipments, per Counterpoint Research.*
+<figure class="header">
+  <img class="header" src="/assets/img/2026-12-10-china-ai-new-products-2027-unitree-g1.jpg" alt="A silver and black Unitree G1 humanoid robot with a glowing blue face panel standing on a patterned carpet" loading="lazy" decoding="async">
+  <figcaption>Photo: Sayanesy, “Unitree G1” (18 November 2024, shown at a drone expo according to the Commons description), <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow noopener" target="_blank">CC0 1.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a> (cropped). The G1 is Unitree's small humanoid robot; Unitree is one of the world's leading humanoid makers by shipments, per Counterpoint Research.</figcaption>
+</figure>
 
 ### The market in numbers
 

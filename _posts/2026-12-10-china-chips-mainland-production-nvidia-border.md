@@ -48,8 +48,10 @@ This post answers four questions with sourced reporting: how advanced mainland C
 - **HBM (high-bandwidth memory):** Stacked DRAM that sits next to an AI chip and feeds it data at very high speed. Without enough HBM, even a powerful AI processor cannot run at full speed.
 - **GPU / NPU / AI accelerator:** Chips specialised for the matrix maths used in AI. Nvidia's data-centre GPUs dominate globally; Huawei calls its Ascend products neural processing units (NPUs).
 
-![A silicon wafer being lifted from semiconductor processing equipment](/assets/img/2026-12-10-china-chips-wafer.jpg)
-*A silicon wafer coming out of processing equipment – the starting point for every chip discussed below. Photo: Wikideas1 (source: Purdue Engineering / YouTube), CC BY 4.0, via Wikimedia Commons – https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg (re-encoded as JPEG).*
+<figure class="header">
+  <img class="header" src="/assets/img/2026-12-10-china-chips-wafer.jpg" alt="A silicon wafer being lifted from semiconductor processing equipment" loading="lazy" decoding="async">
+  <figcaption>A silicon wafer coming out of processing equipment – the starting point for every chip discussed below. Photo: Wikideas1 (source: Purdue Engineering / YouTube), CC BY 4.0, via Wikimedia Commons – https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg (re-encoded as JPEG).</figcaption>
+</figure>
 
 ## How advanced is mainland production now?
 
@@ -129,8 +131,10 @@ Chip factories are only as good as their tools.
 - A Reuters investigation in late 2025 described a Shenzhen **EUV prototype** that generates EUV light but has not exposed production wafers. Realistic timelines discussed in open reporting cluster around **chip output late in the decade (around 2028–2030)**, not 2026.
 - Elsewhere in the tool chain – etch, deposition, cleaning – Chinese firms such as Naura and AMEC have gained share. Lithography localisation rates remain the weak link (industry association figures cited by Tom's Hardware put lithography localisation far below etch/deposition).
 
-![Technicians in cleanroom suits handling wafers at processing tools](/assets/img/2026-12-10-china-chips-cleanroom.jpg)
-*Wafer processing in a cleanroom. Advanced Chinese fabs still rely heavily on previously imported lithography tools while domestic scanners ramp in low volume. Image: ResearchFrontier, “Precision Wafer Processing in a Cleanroom”, CC BY 4.0, via Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Precision_Wafer_Processing_in_a_Cleanroom.png (re-encoded as JPEG).*
+<figure class="header">
+  <img class="header" src="/assets/img/2026-12-10-china-chips-cleanroom.jpg" alt="Technicians in cleanroom suits handling wafers at processing tools" loading="lazy" decoding="async">
+  <figcaption>Wafer processing in a cleanroom. Advanced Chinese fabs still rely heavily on previously imported lithography tools while domestic scanners ramp in low volume. Image: ResearchFrontier, “Precision Wafer Processing in a Cleanroom”, CC BY 4.0, via Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Precision_Wafer_Processing_in_a_Cleanroom.png (re-encoded as JPEG).</figcaption>
+</figure>
 
 ## What happened to Nvidia chips at the Chinese border?
 
@@ -169,8 +173,10 @@ Separately from Beijing's own import curbs, the **United States** has prosecuted
 
 Chinese port inspections aimed at smuggling and US criminal cases aimed at diversion are two sides of the same grey market. They help explain why "chips at the border" became a political phrase in both capitals.
 
-![Container stacks at Shanghai's Yangshan deep-water port](/assets/img/2026-12-10-china-chips-yangshan-port.jpg)
-*Shanghai's Yangshan port, one of the gateways through which electronics enter mainland China. Reporting on Nvidia hold-ups has focused on major Chinese ports and on stockpiles in Hong Kong rather than on any single terminal. Photo: 神风, “Shanghai-Yangshan-Port-Containers2013-01”, CC BY-SA 3.0, via Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Shanghai-Yangshan-Port-Containers2013-01.JPG (scaled and re-encoded as JPEG).*
+<figure class="header">
+  <img class="header" src="/assets/img/2026-12-10-china-chips-yangshan-port.jpg" alt="Container stacks at Shanghai's Yangshan deep-water port" loading="lazy" decoding="async">
+  <figcaption>Shanghai's Yangshan port, one of the gateways through which electronics enter mainland China. Reporting on Nvidia hold-ups has focused on major Chinese ports and on stockpiles in Hong Kong rather than on any single terminal. Photo: 神风, “Shanghai-Yangshan-Port-Containers2013-01”, CC BY-SA 3.0, via Wikimedia Commons – https://commons.wikimedia.org/wiki/File:Shanghai-Yangshan-Port-Containers2013-01.JPG (scaled and re-encoded as JPEG).</figcaption>
+</figure>
 
 ## Why did Beijing hold the chips back?
 
