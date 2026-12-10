@@ -163,10 +163,16 @@
       var t = b === active ? shared.currentTime : 0;
       b.setAttribute("data-state", on ? "playing" : (b === active && t > 0 && !shared.ended ? "paused" : "idle"));
       b.setAttribute("aria-pressed", on ? "true" : "false");
-      b.setAttribute("aria-label", (on ? "Pause" : "Listen to") + " " + (b.getAttribute("data-title") || "article"));
+      var de = b.getAttribute("data-lang") === "de", title = b.getAttribute("data-title") || "article";
+      if (de) {   // German "AT" button: keep the label "AT", German aria-label, no time text
+        title = title.replace(/ \(Deutsch\)$/, "");
+        b.setAttribute("aria-label", (on ? "Deutsche Audio pausieren: " : "Auf Deutsch anhören: ") + title);
+      } else {
+        b.setAttribute("aria-label", (on ? "Pause" : "Listen to") + " " + title);
+      }
       var txt = b.querySelector(".ap-mini-txt"), tm = b.querySelector(".ap-mini-time");
-      txt.textContent = on ? "Pause" : "Listen";
-      tm.textContent = (b === active && t > 0 && !shared.ended) ? fmt(t) + " / " + fmt(d) : fmt(d);
+      if (!de) txt.textContent = on ? "Pause" : "Listen";
+      if (tm) tm.textContent = (b === active && t > 0 && !shared.ended) ? fmt(t) + " / " + fmt(d) : fmt(d);
       b.style.setProperty("--p", (b === active && d ? Math.min(100, (t / d) * 100) : 0).toFixed(2) + "%");
     }
     function all() { for (var k = 0; k < minis.length; k++) label(minis[k]); }

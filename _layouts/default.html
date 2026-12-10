@@ -212,6 +212,11 @@ body.hb-on .avatar-float{bottom:calc(6rem + env(safe-area-inset-bottom))}
 .ap-mini[data-state="playing"],.ap-mini[data-state="paused"]{border-color:var(--accent);color:var(--ink)}
 .ap-mini-time{font-variant-numeric:tabular-nums;opacity:.8}.ap-mini-time:empty{display:none}
 @media(max-width:600px){.ap-mini{min-height:2.25rem;padding:0 .8rem}}
+/* row of homepage mini buttons: English "Listen" + German "AT" (only when the post has audio_de) */
+.ap-minis{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-top:.55rem;max-width:100%}
+.ap-minis .ap-mini{margin-top:0}
+.ap-mini-de{gap:.3rem;padding:0 .6rem;letter-spacing:.14em}
+@media(max-width:600px){.ap-mini-de{padding:0 .65rem}}
 /* search groups */
 .sr-h{margin:.35rem 0 0;padding:.55rem .9rem .3rem;font-family:var(--mono);font-size:.6rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);border-top:1px solid var(--line)}
 .sr-h:first-child{margin-top:0;border-top:0}
