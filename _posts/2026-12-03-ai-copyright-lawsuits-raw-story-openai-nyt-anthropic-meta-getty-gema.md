@@ -25,6 +25,33 @@ faq:
     answer: "The EU has no general fair use clause. Instead, the 2019 Copyright Directive allows text and data mining for any purpose if access is lawful and the rightholder has not reserved the right in an appropriate, for online content machine-readable, way. Courts are now deciding how this applies to AI training and to models that memorise works."
   - question: "Is this legal advice?"
     answer: "No. This article summarises public court documents and reporting. The cases are ongoing and the law differs between countries. Anyone with a concrete question should consult a qualified lawyer."
+audio: /assets/audio/ai-copyright-lawsuits-raw-story-openai-nyt-anthropic-meta-getty-gema.mp3
+audio_voice: Andrew
+audio_duration: "18:50"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 75, title: "The short version"}
+  - {t: 176, title: "Key terms in plain English"}
+  - {t: 252, title: "What the Second Circuit decided on 4…"}
+  - {t: 386, title: "What happens next"}
+  - {t: 455, title: "The wider US landscape"}
+  - {t: 688, title: "Europe: the UK, Munich and Luxembourg"}
+  - {t: 839, title: "Fair use versus EU text and data…"}
+  - {t: 1007, title: "FAQ"}
+audio_de: /assets/audio/ai-copyright-lawsuits-raw-story-openai-nyt-anthropic-meta-getty-gema-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "24:32"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 96, title: "Die Kurzfassung"}
+  - {t: 238, title: "Fachbegriffe einfach erklärt"}
+  - {t: 348, title: "Was der Second Circuit am 4"}
+  - {t: 511, title: "Wie es weitergeht"}
+  - {t: 601, title: "Die Lage in den USA insgesamt"}
+  - {t: 904, title: "Europa: Großbritannien, München und…"}
+  - {t: 1091, title: "Fair Use und europäisches Text- und…"}
+  - {t: 1298, title: "Häufige Fragen"}
+  - {t: 1402, title: "Was wir nicht überprüfen konnten"}
 ---
 
 Almost every large AI company is being sued over the data its models learned from. Authors, news publishers, music labels, photo agencies, film studios and collecting societies argue that copying their work to train AI without permission or payment is infringement. The companies answer that training is a lawful, transformative use. The answers are now arriving piece by piece, in different courts and different countries.

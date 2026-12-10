@@ -25,6 +25,34 @@ faq:
     answer: "Usually, because prompts and documents stay on your own hardware. It is only as private as your setup: downloaded models, plugins, web interfaces and remote access can still leak data if they are misconfigured."
   - question: "Is this article purchase advice?"
     answer: "No. It explains what the hardware categories can and cannot do, with prices and specifications as published by the makers on the dates given. Prices have changed sharply during 2026 because of memory shortages."
+audio: /assets/audio/running-ai-outside-your-pc-home-servers-macs-steam-machine-dgx-spark.mp3
+audio_voice: Andrew
+audio_duration: "25:51"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 74, title: "The short version"}
+  - {t: 187, title: "Key terms in plain English"}
+  - {t: 345, title: "Home servers, NAS boxes and mini PCs"}
+  - {t: 439, title: "SSDs and the KV cache"}
+  - {t: 640, title: "Apple Silicon Macs"}
+  - {t: 756, title: "The Valve Steam Machine"}
+  - {t: 915, title: "Nvidia DGX Spark and AMD Strix Halo"}
+  - {t: 1250, title: "Privacy, power and cost"}
+  - {t: 1397, title: "FAQ"}
+audio_de: /assets/audio/running-ai-outside-your-pc-home-servers-macs-steam-machine-dgx-spark-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "30:57"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 83, title: "Die Kurzfassung"}
+  - {t: 220, title: "Fachbegriffe einfach erklärt"}
+  - {t: 415, title: "Heimserver, NAS-Geräte und Mini-PCs"}
+  - {t: 527, title: "SSDs und der KV-Cache"}
+  - {t: 765, title: "Macs mit Apple Silicon"}
+  - {t: 901, title: "Die Valve Steam Machine"}
+  - {t: 1088, title: "Nvidia DGX Spark und AMD Strix Halo"}
+  - {t: 1485, title: "Datenschutz, Stromverbrauch und Kosten"}
+  - {t: 1666, title: "Häufige Fragen"}
 ---
 
 Most people meet AI through a browser tab or an app that sends every question to a data centre. A growing number of people want to run the models themselves – for privacy, to avoid subscription costs, to experiment, or simply because they like owning their tools. But the computer under the desk is often the wrong place: a laptop has too little memory, a gaming PC is loud and power-hungry, and an office PC was never designed for AI.

@@ -25,6 +25,34 @@ faq:
     answer: "No. AI welfare research asks whether some AI systems could one day have interests that matter morally, and what low-cost precautions make sense under uncertainty. Legal personhood is a much bigger step: it would let an entity hold rights and duties in court. Many researchers who take AI welfare seriously do not argue for AI legal personhood."
   - question: "How are AI safety and AI rights connected?"
     answer: "Both are about responsibility. Safety rules try to keep humans accountable for what AI systems do. Critics of AI personhood warn that giving AI systems legal status could let companies shift liability onto the machine. Supporters of AI welfare research argue that ignoring the question entirely could become its own ethical risk if future systems do have morally relevant experiences."
+audio: /assets/audio/ai-safety-ai-personhood-microsoft-magnifica-humanitas.mp3
+audio_voice: Andrew
+audio_duration: "27:37"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 80, title: "The short version"}
+  - {t: 230, title: "Microsoft"}
+  - {t: 525, title: "Magnifica Humanitas"}
+  - {t: 848, title: "\"Against Personhood for AI\""}
+  - {t: 1091, title: "What is actually on the table in…"}
+  - {t: 1234, title: "The moral status debate"}
+  - {t: 1398, title: "How safety and rights connect"}
+  - {t: 1505, title: "Facts versus predictions"}
+  - {t: 1588, title: "What we could not verify"}
+audio_de: /assets/audio/ai-safety-ai-personhood-microsoft-magnifica-humanitas-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "34:40"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 106, title: "Das Wichtigste in Kürze"}
+  - {t: 306, title: "Microsoft"}
+  - {t: 687, title: "Magnifica Humanitas"}
+  - {t: 1056, title: "„Gegen Personenstatus für KI“"}
+  - {t: 1366, title: "Was in Delaware und Argentinien…"}
+  - {t: 1544, title: "Die Debatte über den moralischen Status"}
+  - {t: 1742, title: "Wie Sicherheit und Rechte zusammenhängen"}
+  - {t: 1872, title: "Fakten und Vorhersagen"}
+  - {t: 1980, title: "Was wir nicht überprüfen konnten"}
 ---
 
 In the first week of December 2026, two very different groups published statements about artificial intelligence within a day of each other. On **8 December**, Microsoft asked the United States Congress for binding AI safety law. One day earlier, a coalition of religious leaders, scholars and technology workers published a statement **against legal or moral personhood for AI**. They come from different directions, yet both point to the same document: Pope Leo XIV's first encyclical, **Magnifica Humanitas**, published in May.

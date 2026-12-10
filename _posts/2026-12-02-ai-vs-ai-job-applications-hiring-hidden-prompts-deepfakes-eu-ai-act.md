@@ -25,6 +25,34 @@ faq:
     answer: "Employers and employment agencies that use automated employment decision tools for candidates in New York City must have a bias audit done within one year before use, publish a summary of the results and notify candidates. Penalties range from 500 to 1,500 US dollars per violation, but a December 2025 state audit found enforcement weak."
   - question: "Should I use AI to write my application?"
     answer: "That is a personal choice. Neutral observations from the sources: AI can help with structure, language and preparation, but generic, unchecked text is easy to spot, and many employers now add human interviews and live tasks. Facts you claim should be accurate and checkable."
+audio: /assets/audio/ai-vs-ai-job-applications-hiring-hidden-prompts-deepfakes-eu-ai-act.mp3
+audio_voice: Andrew
+audio_duration: "18:34"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 58, title: "The short version"}
+  - {t: 209, title: "What the Greenhouse survey actually says"}
+  - {t: 339, title: "The arms race"}
+  - {t: 411, title: "Hidden prompts in job ads and CVs"}
+  - {t: 492, title: "Applicant tracking systems and AI…"}
+  - {t: 564, title: "One-way and AI interviews"}
+  - {t: 701, title: "The rules"}
+  - {t: 831, title: "Practical takeaways, neutrally stated"}
+  - {t: 968, title: "FAQ"}
+audio_de: /assets/audio/ai-vs-ai-job-applications-hiring-hidden-prompts-deepfakes-eu-ai-act-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "24:12"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 74, title: "Die Kurzfassung"}
+  - {t: 271, title: "Was die Greenhouse-Umfrage tatsächlich…"}
+  - {t: 526, title: "Versteckte Prompts in Stellenanzeigen…"}
+  - {t: 636, title: "Bewerbermanagementsysteme und…"}
+  - {t: 728, title: "Einseitige Video-Interviews und…"}
+  - {t: 908, title: "Die Regeln"}
+  - {t: 1072, title: "Praktische Hinweise, neutral formuliert"}
+  - {t: 1251, title: "Häufige Fragen"}
+  - {t: 1362, title: "Was wir nicht überprüfen konnten"}
 ---
 
 Applying for a job in 2026 increasingly means one AI talking to another. The employer's job advertisement may have been drafted by AI. The candidate's CV and cover letter may have been polished, or entirely written and sent, by AI. The employer's software then reads, ranks and sometimes interviews the candidate using AI. As one Australian recruiter told The Guardian, "You've got this triangular situation where they're all trying to outsmart each other."

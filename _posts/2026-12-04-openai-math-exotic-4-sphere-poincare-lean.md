@@ -25,6 +25,20 @@ faq:
     answer: "No. In 2026 OpenAI also claimed a Navier-Stokes blow-up result that settled one option of the Clay Millennium Problem, though mathematicians dispute how much it means, and an Anthropic mathematician working with Claude produced a Lean proof of the Riemann Hypothesis that the Lean and Mathlib communities certified as correct. Earlier milestones include AI gold-medal performance at the 2025 International Mathematical Olympiad."
   - question: "Why are some mathematicians critical?"
     answer: "In September 2026, 25 Fields Medallists signed a declaration saying the push by AI companies to solve problems as benchmarks is detrimental to mathematics, citing rushed announcements, attribution and plagiarism concerns and the loss of human understanding. There have also been overstated claims and withdrawn papers."
+audio: /assets/audio/openai-math-exotic-4-sphere-poincare-lean.mp3
+audio_voice: Andrew
+audio_duration: "26:24"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 103, title: "The short version"}
+  - {t: 193, title: "Key terms in plain English"}
+  - {t: 288, title: "What OpenAI announced on 4 December"}
+  - {t: 469, title: "A 120-year-old question"}
+  - {t: 578, title: "What an exotic four-sphere is, and how…"}
+  - {t: 696, title: "Two Lean proofs, checked at MIT"}
+  - {t: 846, title: "What Lean does and does not prove"}
+  - {t: 1026, title: "A year of AI mathematics"}
+  - {t: 1290, title: "The controversies"}
 ---
 
 On 4 December 2026, OpenAI added six new manuscripts to its public mathematics repository and made a remarkable claim: an unreleased internal model had found **exotic four-dimensional spheres**. If correct, this settles the last open case of a family of questions that began with the French mathematician **Henri Poincaré** in 1904. It would mean that the **smooth Poincaré conjecture in dimension four**, one of the most famous open problems in topology, is false.

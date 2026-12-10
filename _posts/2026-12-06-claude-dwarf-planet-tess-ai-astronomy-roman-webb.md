@@ -25,6 +25,34 @@ faq:
     answer: "NASA's Nancy Grace Roman Space Telescope, launched on 30 August 2026, released its first images on 7 December 2026. It is still being commissioned; NASA expects full science operations by 1 January 2027."
   - question: "Can AI results in astronomy be trusted?"
     answer: "Only after independent confirmation. In this case the candidate was recovered in images from several other telescopes, including one image not used to fit the orbit, and found independently by a second team. Machine-learning tools in astronomy are usually tested with fake signals injected into real data and checked against other observations."
+audio: /assets/audio/claude-dwarf-planet-tess-ai-astronomy-roman-webb.mp3
+audio_voice: Andrew
+audio_duration: "22:50"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 80, title: "The short version"}
+  - {t: 166, title: "Key terms in plain English"}
+  - {t: 226, title: "What was found"}
+  - {t: 459, title: "How big, and how far?"}
+  - {t: 643, title: "The method"}
+  - {t: 749, title: "The context"}
+  - {t: 825, title: "AI in astronomy"}
+  - {t: 1057, title: "The new telescope"}
+  - {t: 1190, title: "What the dwarf-planet story does and…"}
+audio_de: /assets/audio/claude-dwarf-planet-tess-ai-astronomy-roman-webb-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "28:26"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 100, title: "Das Wichtigste in Kürze"}
+  - {t: 289, title: "Was gefunden wurde"}
+  - {t: 572, title: "Wie groß und wie weit entfernt?"}
+  - {t: 789, title: "Die Methode"}
+  - {t: 930, title: "Der Zusammenhang"}
+  - {t: 1020, title: "KI in der Astronomie"}
+  - {t: 1313, title: "Das neue Teleskop"}
+  - {t: 1476, title: "Was die Zwergplaneten-Geschichte zeigt…"}
+  - {t: 1625, title: "Was wir nicht überprüfen konnten"}
 ---
 
 Astronomers have catalogued more than 6,000 planets around other stars, yet finding a sizeable new body in our own solar system has become rare. In November 2026, one turned up in public archives. A University of Toronto PhD student asked Anthropic's AI model **Claude** to search old images from NASA's **TESS** space telescope, and within hours it had found a bright, distant object that may be large enough to be a dwarf planet. At almost the same time, a team at **MIT** found the same object with its own search.

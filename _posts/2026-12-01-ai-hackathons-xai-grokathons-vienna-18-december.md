@@ -25,6 +25,34 @@ faq:
     answer: "Not clearly. The listing names SpaceXSI as the first sponsor and sits on a “SpaceXSI for Vienna, Austria” community calendar, but the hosts describe themselves as community organisers and ambassadors. We found no post about the event from the company’s own account. Treat it as a community event with company support, unless the company says otherwise."
   - question: "How can I join the Vienna hackathon?"
     answer: "Through the registration page on Luma (luma.com/spacexai-vienna). Tickets exist for hackers, judges, mentors and volunteers, all free and all subject to host approval. The form asks about your role, experience and optional profiles, and whether you want to be contacted about jobs. Read the terms and the photo-consent question before you submit."
+audio: /assets/audio/ai-hackathons-xai-grokathons-vienna-18-december.mp3
+audio_voice: Andrew
+audio_duration: "24:18"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 97, title: "The short version"}
+  - {t: 180, title: "What is an AI hackathon, and how does…"}
+  - {t: 269, title: "Why do AI labs run hackathons?"}
+  - {t: 378, title: "xAI’s hackathons, step by step"}
+  - {t: 591, title: "The community wave since November 2026"}
+  - {t: 771, title: "The Grok Build Hackathon in Vienna on…"}
+  - {t: 1010, title: "How do other labs’ hackathons compare?"}
+  - {t: 1180, title: "Practical tips for attendees"}
+  - {t: 1371, title: "What we could not verify"}
+audio_de: /assets/audio/ai-hackathons-xai-grokathons-vienna-18-december-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "30:32"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 226, title: "Was ist ein KI-Hackathon, und wie…"}
+  - {t: 337, title: "Warum veranstalten KI-Labore Hackathons?"}
+  - {t: 477, title: "xAIs Hackathons, Schritt für Schritt"}
+  - {t: 743, title: "Die Community-Welle seit November 2026"}
+  - {t: 967, title: "Der Grok Build Hackathon in Wien am 18"}
+  - {t: 1256, title: "Wie vergleichen sich die Hackathons…"}
+  - {t: 1456, title: "Praktische Tipps für Teilnehmende"}
+  - {t: 1623, title: "Häufige Fragen"}
+  - {t: 1725, title: "Was wir nicht überprüfen konnten"}
 ---
 
 *Editor’s note: This article was published on 9 December 2026 and is backdated to 1 December 2026. It may therefore cite sources dated after its post date.*

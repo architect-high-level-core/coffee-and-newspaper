@@ -25,6 +25,34 @@ faq:
     answer: "Yes. Measures in force since 1 September 2025 require visible labels on AI-generated text, images, audio, video and virtual scenes in many situations, plus hidden labels in the file metadata. Platforms such as Douyin, WeChat, Weibo and Xiaohongshu ask users to declare AI content and add labels themselves when they detect it."
   - question: "What does the EU AI Act require?"
     answer: "Article 50 has applied since 2 August 2026. Providers of generative AI must mark outputs in a machine-readable way, and professional users must label deepfakes and AI-generated text published on matters of public interest without human editorial control. Purely personal use is excluded."
+audio: /assets/audio/ai-content-social-media-streaming-tidal-spotify-youtube-meta-tiktok-china-eu.mp3
+audio_voice: Andrew
+audio_duration: "18:04"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 54, title: "The short version"}
+  - {t: 214, title: "Tidal: the first major streaming ban"}
+  - {t: 312, title: "Spotify and Deezer"}
+  - {t: 426, title: "YouTube: disclosure, automatic labels…"}
+  - {t: 510, title: "Meta: \"AI info\" labels and a new…"}
+  - {t: 650, title: "China: labelling by law"}
+  - {t: 770, title: "The EU AI Act"}
+  - {t: 856, title: "What this means for creators and…"}
+  - {t: 945, title: "FAQ"}
+audio_de: /assets/audio/ai-content-social-media-streaming-tidal-spotify-youtube-meta-tiktok-china-eu-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "23:08"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 69, title: "Die Kurzfassung"}
+  - {t: 279, title: "Tidal: das erste große Verbot im…"}
+  - {t: 399, title: "Spotify und Deezer"}
+  - {t: 547, title: "YouTube: Offenlegung, automatische…"}
+  - {t: 649, title: "Meta: „KI-Info“ und eine neue Strafe…"}
+  - {t: 826, title: "China: Kennzeichnung per Gesetz"}
+  - {t: 978, title: "Das KI-Gesetz der EU"}
+  - {t: 1088, title: "Was das für Creator und Hörer bedeutet"}
+  - {t: 1202, title: "Häufige Fragen"}
 ---
 
 Open any music app or social feed in late 2026 and you will meet content no human wrote, sang or filmed. Some of it is creative, much of it is what users now call "AI slop": cheap, mass-produced material uploaded in the hope of collecting a few cents per stream or a few seconds of attention. Platforms have responded very differently – from outright bans to labels, filters and user sliders – and governments in China and the EU have written labelling into law.
