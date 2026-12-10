@@ -25,6 +25,20 @@ faq:
     answer: "Not as a blanket ban. From 29 December 2026 exporters need a licence for certain fast or rugged legged and wheel-legged robots, plus related joints, software and technology. Reuters reports that robots with one or two legs are exempt from the hardware restrictions, which may exclude many humanoids, but the software and technology controls apply to all legged robots. China's commerce ministry says compliant applications will be approved."
   - question: "Which Chinese news sites are best for following AI?"
     answer: "In English: Caixin Global for business reporting, 36Kr and TechNode for product launches and start-ups, Pandaily for consumer tech, SCMP for broader analysis and Xinhua for official positions. In Chinese: IT Home for fast product news, Jiqizhixin and QbitAI for AI-specialist coverage, and Jiemian and Sina Tech for business and technology news."
+audio_de: /assets/audio/china-ai-new-products-2027-models-agents-glasses-robots-news-sites-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "46:21"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 123, title: "Das Wichtigste in Kürze"}
+  - {t: 316, title: "Wichtige Begriffe einfach erklärt"}
+  - {t: 457, title: "Wo man Chinas KI-Nachrichten verfolgen…"}
+  - {t: 769, title: "Spitzenmodelle"}
+  - {t: 1687, title: "Agenten, Apps und kreative Werkzeuge"}
+  - {t: 1942, title: "Geräte: smarte Brillen"}
+  - {t: 2119, title: "Roboter: Humanoide mit Terminen und…"}
+  - {t: 2528, title: "Fakten und Vorhersagen"}
+  - {t: 2633, title: "Was wir nicht überprüfen konnten"}
 ---
 
 For years, the question "What is China doing in AI?" could be answered with one or two names. In December 2026 that no longer works. In the last ten weeks Chinese companies have shipped a multi-trillion-parameter model tuned for Chinese chips, a small model that runs on a laptop, a personal agent from ByteDance, an AI video model that can produce 30-second shots, smart glasses with eye tracking, and humanoid robots with a mass-production date. At the same time, Beijing has announced export controls on certain robots.

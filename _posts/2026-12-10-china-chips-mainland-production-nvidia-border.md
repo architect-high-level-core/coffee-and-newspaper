@@ -23,6 +23,20 @@ faq:
     answer: "For many domestic inference and mid-scale training jobs, Chinese chips are already in commercial use, and software ecosystems such as Huawei's Ascend stack and DeepSeek's DeepInfer are maturing. On single-chip peak performance, high-bandwidth memory and the CUDA software ecosystem, Nvidia still leads. Industry analysts such as Counterpoint Research expect the advanced manufacturing supply gap to last into late 2028. Chinese firms often compensate by clustering many chips and redesigning models around local hardware limits."
   - question: "What is the US policy context in late 2026?"
     answer: "Since 2022 the US has restricted advanced AI chips and chipmaking tools to China. In January 2026 the Trump administration allowed licensed H200 sales to approved Chinese customers under conditions, while Blackwell and newer chips remained barred. On 16 November 2026 the Bureau of Industry and Security issued an interim final rule that also restricts remote access to advanced compute for Chinese end users and tightens diversion controls. China called the remote-access rule an abuse of export controls and threatened countermeasures."
+audio_de: /assets/audio/china-chips-mainland-production-nvidia-border-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "39:45"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 89, title: "Das Wichtigste in Kürze"}
+  - {t: 333, title: "Wichtige Begriffe einfach erklärt"}
+  - {t: 436, title: "Wie weit ist die Fertigung auf dem…"}
+  - {t: 1215, title: "Was ist mit Nvidia-Chips an der…"}
+  - {t: 1602, title: "Warum hat Peking die Chips…"}
+  - {t: 1862, title: "Politischer Rahmen"}
+  - {t: 2045, title: "Was das in der Praxis bedeutet…"}
+  - {t: 2107, title: "Was wir nicht verifizieren konnten"}
+  - {t: 2223, title: "FAQ"}
 ---
 
 Mainland China wants to design, manufacture and package the chips that power artificial intelligence at home. By December 2026 that ambition is no longer only a slogan. Chinese foundries, memory makers and AI-chip designers are shipping more product than a few years ago. At the same time, Chinese customs and regulators have repeatedly held back or discouraged Nvidia processors that the United States had, at times, allowed China to buy.
