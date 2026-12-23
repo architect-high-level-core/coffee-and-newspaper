@@ -25,6 +25,30 @@ faq:
     answer: "Three Western-aligned vendors—Synopsys, Cadence Design Systems, and Siemens EDA—control roughly 70 to 80 percent of the global EDA market and over 70 percent of China's domestic market. Although Washington lifted its May 2025 EDA curbs in July 2025, renewed US export legislation in December 2026 underscored the ongoing risk of sudden licence restrictions."
   - question: "Will frontier AI models replace EDA software companies?"
     answer: "Unlikely in the foreseeable future. MiniMax itself concluded after months of closed-loop testing that the cheaper AI generation becomes, the more valuable deterministic EDA verification becomes, because chip designs must still pass strict physical simulation and foundry sign-off."
+audio: /assets/audio/ai-chip-design-china-minimax-m4-domestic-eda-partnerships.mp3
+audio_voice: Andrew
+audio_duration: "29:33"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 121, title: "What MiniMax announced on December 22"}
+  - {t: 346, title: "Inside the M4 sparse attention…"}
+  - {t: 615, title: "Benchmarks, reinforcement learning and…"}
+  - {t: 948, title: "Why EDA is China's most sensitive chip…"}
+  - {t: 1174, title: "How China's AI chip design push…"}
+  - {t: 1401, title: "From FPGA prototype to commercial…"}
+  - {t: 1622, title: "What this means for 2027"}
+audio_de: /assets/audio/ai-chip-design-china-minimax-m4-domestic-eda-partnerships-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "29:19"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 152, title: "Was MiniMax am 22"}
+  - {t: 419, title: "Im Inneren des M4-Beschleunigers für…"}
+  - {t: 712, title: "Benchmarks, bestärkendes Lernen und…"}
+  - {t: 1066, title: "Warum EDA Chinas empfindlichster…"}
+  - {t: 1266, title: "Wie Chinas KI-Chipdesign im Vergleich…"}
+  - {t: 1462, title: "Vom FPGA-Prototyp zum kommerziellen Chip"}
+  - {t: 1639, title: "Was das für 2027 bedeutet"}
 ---
 
 ## The short version

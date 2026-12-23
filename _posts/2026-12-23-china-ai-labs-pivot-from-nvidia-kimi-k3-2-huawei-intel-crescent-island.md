@@ -23,6 +23,32 @@ faq:
     answer: "Almost certainly not. While Alibaba aims to move all its AI model training onto domestic T-Head silicon by 2027 and Chinese cloud providers are rapidly expanding Huawei Ascend deployments, domestic foundry capacity, advanced lithography, yields and software tooling remain major constraints. Bloomberg Intelligence analyst Robert Lea wrote in December 2026 that although rising domestic chip supply should eventually let China catch up, Chinese firms are unlikely to become self-sufficient before 2030."
   - question: "Could the new US chip export bill (S.6088) block Intel's Crescent Island shipments to China?"
     answer: "It remains unclear. The US Senate and House unanimously passed the Export Controls Modernization Act of 2026 (S.6088) on 20–21 December 2026, adding stricter export-license oversight and chip location-verification mandates. As of 23 December 2026, President Donald Trump had not yet signed the bill into law, and Reuters noted that its exact impact on future Crescent Island shipments has not yet been determined."
+audio: /assets/audio/china-ai-labs-pivot-from-nvidia-kimi-k3-2-huawei-intel-crescent-island.mp3
+audio_voice: Andrew
+audio_duration: "26:55"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 120, title: "Why late December 2026 marks a turning…"}
+  - {t: 285, title: "Moonshot AI builds Kimi Flash for…"}
+  - {t: 517, title: "Inside the 2027 budget shift at…"}
+  - {t: 747, title: "Engineering around the HBM wall with…"}
+  - {t: 949, title: "Intel's Crescent Island opening and the…"}
+  - {t: 1173, title: "Export controls, data scarcity and the…"}
+  - {t: 1398, title: "What this means for global AI hardware…"}
+  - {t: 1511, title: "What we could not verify"}
+audio_de: /assets/audio/china-ai-labs-pivot-from-nvidia-kimi-k3-2-huawei-intel-crescent-island-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "27:06"
+audio_de_chapters:
+  - {t: 0, title: "Kurzfassung"}
+  - {t: 130, title: "Warum der späte Dezember 2026 eine…"}
+  - {t: 288, title: "Moonshot AI optimiert Kimi Flash für…"}
+  - {t: 518, title: "Der Budgetschwenk für 2027 bei MiniMax…"}
+  - {t: 745, title: "Wie SSD-Auslagerung und SuperNodes die…"}
+  - {t: 940, title: "Intels Chance mit Crescent Island und…"}
+  - {t: 1155, title: "Exportkontrollen, Datenknappheit und…"}
+  - {t: 1397, title: "Was das 2027 für globale KI-Hardware…"}
+  - {t: 1516, title: "Was wir nicht unabhängig prüfen konnten"}
 ---
 
 ## The short version

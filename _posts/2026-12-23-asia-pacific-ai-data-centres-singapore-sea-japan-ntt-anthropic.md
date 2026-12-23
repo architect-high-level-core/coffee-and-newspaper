@@ -23,6 +23,33 @@ faq:
     answer: "Behind-the-meter co-location places an AI data centre directly beside an existing power plant so electricity flows straight from the generator's site into the server halls without waiting years for public transmission-line upgrades. In November 2026, Nikkei and Data Center Dynamics reported that Japan's largest power generator, JERA, was in talks with Meta, Anthropic, Amazon, Google, and Microsoft to replicate a 400 MW deal it signed in October 2026 with Dell and Rhaelm at its 4.38 GW Chiba Thermal Power Station."
   - question: "How much extra electricity does Japan expect AI data centres to need by 2035?"
     answer: "Under Japan's Power GX strategy finalised on 21 December 2026, the government expects additional AI data centre demand to exceed 10 gigawatts by 2031 and 20 gigawatts by 2035 — far above grid coordinator OCCTO's earlier estimate of about 4 gigawatts by fiscal 2031. In response, Tokyo set a target to secure 15 gigawatts of supporting power infrastructure by 2031 and roughly 30 gigawatts by 2035."
+audio: /assets/audio/asia-pacific-ai-data-centres-singapore-sea-japan-ntt-anthropic.mp3
+audio_voice: Andrew
+audio_duration: "25:58"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 10, title: "The short version"}
+  - {t: 188, title: "Singapore and Sea's first self-built AI…"}
+  - {t: 438, title: "Why Singapore's limits push megawatts…"}
+  - {t: 667, title: "Japan's reported megaprojects"}
+  - {t: 858, title: "Co-locating AI at Japanese power plants"}
+  - {t: 1049, title: "Power, cooling and PUE"}
+  - {t: 1241, title: "Sovereign cloud, export controls and…"}
+  - {t: 1393, title: "How Asia-Pacific compares with Europe…"}
+audio_de: /assets/audio/asia-pacific-ai-data-centres-singapore-sea-japan-ntt-anthropic-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "27:54"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 13, title: "Die Kurzfassung"}
+  - {t: 187, title: "Singapur und Seas erstes selbst…"}
+  - {t: 452, title: "Warum Singapurs Grenzen Megawatt nach…"}
+  - {t: 689, title: "Japans berichtete Megaprojekte"}
+  - {t: 898, title: "KI direkt neben Kraftwerken"}
+  - {t: 1096, title: "Strom, Kühlung und PUE"}
+  - {t: 1309, title: "Souveräne Cloud, Exportkontrollen und…"}
+  - {t: 1480, title: "Wie Asien-Pazifik im Vergleich zu…"}
+  - {t: 1605, title: "Was wir nicht verifizieren konnten"}
 ---
 
 ## The short version
