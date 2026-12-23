@@ -23,6 +23,28 @@ faq:
     answer: "On 8 September 2026, Mistral AI announced a 3-billion-euro Series D funding round (roughly 3.58 billion US dollars at the time) led by Samsung at a post-money valuation of more than 21 billion euros (about 24 billion US dollars). Investors included Advent, funds managed by BlackRock, the Grand Duchy of Luxembourg, ASML, NVIDIA, Bpifrance, BNP Paribas CIB, a16z, General Catalyst, Lightspeed and Salesforce Ventures."
   - question: "How does Mistral AI position itself against US and Chinese AI labs?"
     answer: "Mistral competes on efficiency per parameter, self-hosted enterprise control, and European sovereign infrastructure rather than matching the sheer capital expenditure of US hyperscalers. Against Chinese open-weight leaders such as DeepSeek, Qwen and Kimi, Mistral pitches comparable performance at smaller hardware footprints, European data sovereignty, and—pragmatically—even hosts rival open models like Z.ai's GLM-5.4 on its own European Mistral Cloud."
+audio: /assets/audio/mistral-ai-december-2026-mistral-5-nvidia-discovery-science.mp3
+audio_voice: Andrew
+audio_duration: "17:06"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 10, title: "The short version"}
+  - {t: 128, title: "Mistral 5 Nano and Flash"}
+  - {t: 389, title: "The license catch"}
+  - {t: 539, title: "Mistral Discovery"}
+  - {t: 733, title: "Sovereign cloud, multi-model pragmatism…"}
+  - {t: 862, title: "Europe between the United States and…"}
+audio_de: /assets/audio/mistral-ai-december-2026-mistral-5-nvidia-discovery-science-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "19:28"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 12, title: "Die Kurzfassung"}
+  - {t: 162, title: "Mistral 5 Nano und Flash"}
+  - {t: 473, title: "Der Lizenz-Haken"}
+  - {t: 649, title: "Mistral Discovery"}
+  - {t: 859, title: "Souveräne Cloud…"}
+  - {t: 994, title: "Europa zwischen den Vereinigten Staaten…"}
 ---
 
 ## The short version

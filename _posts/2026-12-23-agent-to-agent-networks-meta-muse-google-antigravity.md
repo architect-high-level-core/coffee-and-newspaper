@@ -23,6 +23,30 @@ faq:
     answer: "Google's launch announcement excludes the European Economic Area (including the EU), the United Kingdom, and Switzerland, and also excludes Gemini Enterprise accounts. Google did not publish an official explanation for the regional exclusion; Antigravity remains available in those countries on desktop, web, IDE, and command-line tools."
   - question: "What other late-December 2026 launches fit this trend?"
     answer: "On 18 December 2026, Anthropic launched a US beta of saved logins for Claude's cloud browser, locking credentials behind passkey approval by default. On 21 December 2026, Shopify Labs released Shell, an experimental app where AI agents build custom store software and automations on live Shopify data while staging changes in drafts by default."
+audio: /assets/audio/agent-to-agent-networks-meta-muse-google-antigravity.mp3
+audio_voice: Andrew
+audio_duration: "15:33"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 113, title: "Key terms in plain language"}
+  - {t: 205, title: "Meta's Muse Network and background…"}
+  - {t: 321, title: "How Meta tries to keep agent-to-agent…"}
+  - {t: 502, title: "Google Antigravity Mobile for coding…"}
+  - {t: 617, title: "Why Europe and enterprise accounts are…"}
+  - {t: 720, title: "Saved logins and store harnesses in…"}
+  - {t: 846, title: "What to watch in 2027"}
+audio_de: /assets/audio/agent-to-agent-networks-meta-muse-google-antigravity-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "18:00"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 141, title: "Wichtige Begriffe einfach erklärt"}
+  - {t: 253, title: "Metas Muse Network und Koordination im…"}
+  - {t: 391, title: "Wie Meta den Austausch zwischen Agenten…"}
+  - {t: 601, title: "Google Antigravity Mobile für…"}
+  - {t: 728, title: "Warum Europa und Unternehmenskonten…"}
+  - {t: 835, title: "Gespeicherte Logins und Shop-Agenten…"}
+  - {t: 974, title: "Worauf es 2027 ankommt"}
 ---
 
 ## The short version

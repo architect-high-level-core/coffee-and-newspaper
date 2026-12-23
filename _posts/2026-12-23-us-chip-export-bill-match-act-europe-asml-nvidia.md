@@ -23,6 +23,28 @@ faq:
     answer: "Not as of 23 December 2026. The bill was presented to the White House on 21 December. On 22 December, President Trump was noncommittal, telling reporters 'We'll see, I'm looking at it now,' and telling the Wall Street Journal he had reservations because the law could push chip stocks lower."
   - question: "How does this connect to China's own chip push and the 10 January deadline?"
     answer: "China's Commerce Ministry called the bill egregious and warned of countermeasures. Both the fragile US-China trade truce and Beijing's suspension of its October 2025 extraterritorial rare-earth export rules expire on 10 January 2027. Meanwhile, S.6088 targets the deep-ultraviolet (DUV) tools and maintenance services that Chinese foundries like SMIC still depend on."
+audio: /assets/audio/us-chip-export-bill-match-act-europe-asml-nvidia.mp3
+audio_voice: Andrew
+audio_duration: "15:23"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 126, title: "How a chip-smuggling scandal produced a…"}
+  - {t: 267, title: "What the bill actually requires"}
+  - {t: 438, title: "The MATCH Act and the 150-day clock for…"}
+  - {t: 565, title: "Why chip and equipment stocks dropped"}
+  - {t: 651, title: "Europe and the Netherlands push back"}
+  - {t: 793, title: "China's warning and the January 10…"}
+audio_de: /assets/audio/us-chip-export-bill-match-act-europe-asml-nvidia-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "15:30"
+audio_de_chapters:
+  - {t: 0, title: "Kurzfassung"}
+  - {t: 138, title: "Wie ein Schmuggelskandal zu einem…"}
+  - {t: 286, title: "Was das Gesetz konkret verlangt"}
+  - {t: 448, title: "Der MATCH Act und die 150-Tage-Frist…"}
+  - {t: 576, title: "Warum Chip- und Ausrüster-Aktien fielen"}
+  - {t: 657, title: "Europa und die Niederlande wehren sich"}
+  - {t: 795, title: "Chinas Warnung und der…"}
 ---
 
 ## The short version

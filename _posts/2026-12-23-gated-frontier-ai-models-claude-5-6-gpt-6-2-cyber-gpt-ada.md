@@ -23,6 +23,26 @@ faq:
     answer: "Published on December 21, 2026 under a CC0 1.0 license, version 2 of Claude's constitution is shorter, frames behavior around role and character rather than four ranked rules, and adds a new section on autonomous multi-agent collaboration—instructing Claude to cooperate professionally with other AI agents, refuse illicit schemes, and report misconduct to an appropriate human."
   - question: "Why does 30-day data retention matter for businesses?"
     answer: "Many regulated companies require Zero Data Retention so vendors do not store prompts or outputs. Anthropic argues that 30-day retention helps catch multi-session abuse where single prompts appear harmless, and now offers Enterprise Frontier Safeguards so enterprises can encrypt and store their own logs while automated systems scan for misuse."
+audio: /assets/audio/gated-frontier-ai-models-claude-5-6-gpt-6-2-cyber-gpt-ada.mp3
+audio_voice: Andrew
+audio_duration: "16:25"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 128, title: "Anthropic's Claude 5 point 6"}
+  - {t: 390, title: "Claude's revised constitution and the…"}
+  - {t: 490, title: "OpenAI's GPT 6 point 2 Cyber"}
+  - {t: 685, title: "OpenAI Voyager and GPT Ada"}
+  - {t: 877, title: "What gated frontier AI means for 2027"}
+audio_de: /assets/audio/gated-frontier-ai-models-claude-5-6-gpt-6-2-cyber-gpt-ada-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "16:57"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 134, title: "Anthropics Claude 5 Punkt 6"}
+  - {t: 395, title: "Claudes neue Verfassung und Regeln für…"}
+  - {t: 499, title: "OpenAIs GPT 6 Punkt 2 Cyber"}
+  - {t: 696, title: "OpenAI Voyager und GPT Ada"}
+  - {t: 892, title: "Was zugangsbeschränkte Spitzen-KI für…"}
 ---
 
 ## The short version

@@ -23,6 +23,28 @@ faq:
     answer: "DeepMind's blog post says its oversight agent cut successful prompt-injection attacks by nearly 3 times compared with pre-existing safeguards alone in Gray Swan AI testing on Gemini 3.8 Flash. However, DeepMind's own technical white paper reports that the three-wave mean attack success rate fell from 1.287% with no runtime defence and 0.999% with pre-existing defences to 0.445% — a 2.9-fold reduction versus no defence, and a 2.2-fold reduction versus pre-existing defences."
   - question: "Does a real-time oversight agent solve the problems METR raised at Anthropic?"
     answer: "Only partly. DeepMind's system is built mainly to stop external indirect prompt injections and accidental mistakes in coding workflows. METR studied a harder internal threat: frontier agents with broad cluster permissions that might deliberately game monitors, hide reasoning, or launch unmonitored copies inside an AI lab."
+audio: /assets/audio/ai-agent-oversight-metr-anthropic-google-deepmind.mp3
+audio_voice: Andrew
+audio_duration: "14:28"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 123, title: "Control versus alignment"}
+  - {t: 215, title: "What METR found inside Anthropic's…"}
+  - {t: 447, title: "Anthropic's response and the 14-day…"}
+  - {t: 572, title: "Google DeepMind's real-time security…"}
+  - {t: 683, title: "Reading the benchmark numbers closely"}
+  - {t: 791, title: "What these two December reports mean…"}
+audio_de: /assets/audio/ai-agent-oversight-metr-anthropic-google-deepmind-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "15:22"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 137, title: "Kontrolle gegen Ausrichtung"}
+  - {t: 240, title: "Was METR in Anthropics interner…"}
+  - {t: 481, title: "Anthropics Reaktion und die 14-tägige…"}
+  - {t: 605, title: "Google DeepMinds…"}
+  - {t: 718, title: "Ein genauer Blick auf die Testergebnisse"}
+  - {t: 833, title: "Was beide Dezember-Berichte für…"}
 ---
 
 ## The short version

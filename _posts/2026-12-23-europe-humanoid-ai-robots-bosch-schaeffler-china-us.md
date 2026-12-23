@@ -23,6 +23,28 @@ faq:
     answer: "Germany's NEURA Robotics raised up to US$1.4 billion in June 2026 at a US$7 billion valuation and plans a robot training centre at a Bosch site near Stuttgart in spring 2027. Munich-based Agile Robots raised US$500 million in November 2026 at an US$8.5 billion valuation, while Paris-based Genesis AI raised US$500 million in November 2026 at a US$3.5 billion valuation. Norwegian-founded 1X Technologies focuses on home humanoids, and Switzerland's ABB Robotics remains a major industrial arm maker whose US$5.4 billion sale to SoftBank was blocked in China in November 2026."
   - question: "What is the biggest risk to Europe's factory-first robotics strategy?"
     answer: "Europe still depends heavily on US AI chips such as Nvidia processors and has a smaller late-stage venture capital pool than the US. At the same time, cautious capital spending in Europe's pressured automotive sector could slow domestic adoption just as Chinese robotics makers expand directly into European plants."
+audio: /assets/audio/europe-humanoid-ai-robots-bosch-schaeffler-china-us.mp3
+audio_voice: Andrew
+audio_duration: "16:48"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 127, title: "Key terms in plain English"}
+  - {t: 214, title: "The numbers behind the three-way race"}
+  - {t: 426, title: "How Bosch, Schaeffler and Humanoid are…"}
+  - {t: 598, title: "Beyond Humanoid"}
+  - {t: 774, title: "Strengths and bottlenecks of Europe's…"}
+  - {t: 925, title: "What we could not verify"}
+audio_de: /assets/audio/europe-humanoid-ai-robots-bosch-schaeffler-china-us-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "18:00"
+audio_de_chapters:
+  - {t: 0, title: "Kurzfassung"}
+  - {t: 154, title: "Wichtige Begriffe einfach erklärt"}
+  - {t: 254, title: "Die Zahlen hinter dem Dreikampf"}
+  - {t: 487, title: "Wie Bosch, Schaeffler und Humanoid ein…"}
+  - {t: 671, title: "Weitere europäische Akteure im Rennen…"}
+  - {t: 856, title: "Stärken und Engpässe der europäischen…"}
+  - {t: 996, title: "Was wir nicht überprüfen konnten"}
 ---
 
 ## The short version
