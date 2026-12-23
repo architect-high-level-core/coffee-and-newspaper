@@ -23,6 +23,28 @@ faq:
     answer: "On 18 December 2026, Hyundai Motor Group signed investment agreements raising its planned Saemangeum AI data centre investment from 5.8 trillion won to 10 trillion won (about 7.4 to 7.5 billion US dollars) after securing financing support from the state-backed National Growth Fund and undisclosed overseas investment. Construction is scheduled to start in March 2027 with commercial operations targeted for 2029, paired with a 344.2 billion won, 200-megawatt solar power plant."
   - question: "How competitive are South Korea's domestic AI models and inference chips?"
     answer: "On the hardware side, domestic inference chipmaker FuriosaAI closed a 620 million US dollar Series D in October 2026 and Upstage CEO Kim Sung-hoon reported on 16 December 2026 that running Upstage's Solar model on FuriosaAI's RNGD NPU halves token production costs compared with GPUs. On the model side, however, independent benchmarking firm Artificial Analysis scored the domestic models behind AI for All at 8 to 11 on its intelligence index as of 14 December, compared with 65 for the top-ranked global model."
+audio: /assets/audio/south-korea-sovereign-ai-for-all-robots-hyundai-data-centre.mp3
+audio_voice: Andrew
+audio_duration: "28:17"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 193, title: "AI for All"}
+  - {t: 544, title: "Inside South Korea's sovereign AI stack"}
+  - {t: 881, title: "From chatbots to factories"}
+  - {t: 1128, title: "Semiconductors, Trinity Fab, and the…"}
+  - {t: 1328, title: "Hyundai's 10 trillion won Saemangeum AI…"}
+  - {t: 1557, title: "What this means for 2027 and where the…"}
+audio_de: /assets/audio/south-korea-sovereign-ai-for-all-robots-hyundai-data-centre-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "27:50"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 211, title: "AI for All"}
+  - {t: 614, title: "Südkoreas souveräner KI-Stack"}
+  - {t: 1016, title: "Von Chatbots zu Fabriken"}
+  - {t: 1217, title: "Halbleiter, Trinity Fab und der Kampf…"}
+  - {t: 1374, title: "Hyundais…"}
+  - {t: 1560, title: "Was das für 2027 bedeutet und wo die…"}
 ---
 
 ## The short version

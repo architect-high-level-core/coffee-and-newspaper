@@ -23,6 +23,32 @@ faq:
     answer: "SAP stated that Pigment is intended to become its 'enterprise planning platform of choice' while SAP Analytics Cloud and SAP Integrated Business Planning will continue to be core parts of its planning portfolio. However, SAP did not define 'of choice' or publish a detailed product-reconciliation roadmap, prompting analysts to advise CIOs to pause major new planning builds until engineering priorities and migration paths are clarified."
   - question: "Will Pigment still work for companies that do not use SAP ERP?"
     answer: "Both SAP and Pigment pledged that Pigment will remain open, multi-vendor by design, and available to customers regardless of their underlying ERP system. Independent analysts note that non-SAP Pigment customers—including major tech and AI companies—will want those connector commitments written explicitly into contracts once the acquisition closes."
+audio: /assets/audio/sap-pigment-ai-enterprise-planning-acquisition.mp3
+audio_voice: Andrew
+audio_duration: "28:44"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 145, title: "Inside the deal"}
+  - {t: 318, title: "From Paris Excel challenger to a…"}
+  - {t: 479, title: "Inside Graphite"}
+  - {t: 713, title: "Closing the gap between planning and…"}
+  - {t: 924, title: "SAP's 2026 AI shopping spree"}
+  - {t: 1172, title: "Why chief information officers are…"}
+  - {t: 1412, title: "What this means for Europe's enterprise…"}
+  - {t: 1611, title: "What we could not verify"}
+audio_de: /assets/audio/sap-pigment-ai-enterprise-planning-acquisition-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "28:52"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 168, title: "Der Deal im Detail"}
+  - {t: 353, title: "Vom Pariser Excel-Herausforderer zur…"}
+  - {t: 522, title: "Im Inneren von Graphite"}
+  - {t: 764, title: "Die Lücke zwischen Planung und…"}
+  - {t: 964, title: "SAPs KI-Einkaufstour 2026"}
+  - {t: 1212, title: "Warum IT-Leiter bei der Formulierung…"}
+  - {t: 1423, title: "Was der Deal für Europas…"}
+  - {t: 1624, title: "Was wir nicht verifizieren konnten"}
 ---
 
 ## The short version

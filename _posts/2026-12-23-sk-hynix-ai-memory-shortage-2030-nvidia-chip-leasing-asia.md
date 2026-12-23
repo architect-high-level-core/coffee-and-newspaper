@@ -23,6 +23,30 @@ faq:
     answer: "In December 2026 congressional testimony, Nvidia CEO Jensen Huang described an 'end-to-end compliance business model' where Nvidia retains legal ownership of integrated Vera Rubin systems supplied to regional cloud providers outside the United States. Keeping ownership makes it far easier to enforce physical inspections, Fleet Intelligence tracking, end-user disclosures, and US export-control rules after major smuggling indictments in Malaysia and Singapore."
   - question: "What are Nvidia's reported GPU-hour rental terms, and are they confirmed?"
     answer: "Bloomberg reported on December 18, 2026, citing unnamed sources, that Nvidia proposed taking roughly the first $5 per GPU-hour on overseas Vera Rubin 200 rentals, with regional cloud providers keeping the next $3 (up to $8) and both sides splitting revenue above $8. Nvidia has not officially confirmed those figures, and Bloomberg noted the terms remain subject to change."
+audio: /assets/audio/sk-hynix-ai-memory-shortage-2030-nvidia-chip-leasing-asia.mp3
+audio_voice: Andrew
+audio_duration: "25:56"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 144, title: "SK hynix sounds the alarm on AI memory…"}
+  - {t: 344, title: "Seven-year supply contracts reshape the…"}
+  - {t: 582, title: "Why HBM and advanced packaging are the…"}
+  - {t: 833, title: "Nvidia shifts from selling to leasing…"}
+  - {t: 1062, title: "Smuggling indictments and the US chip…"}
+  - {t: 1262, title: "Hardware leasing versus outright…"}
+  - {t: 1457, title: "What this means for Asia's AI supply…"}
+audio_de: /assets/audio/sk-hynix-ai-memory-shortage-2030-nvidia-chip-leasing-asia-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "29:34"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 147, title: "SK hynix schlägt Alarm wegen…"}
+  - {t: 377, title: "Siebenjährige Lieferverträge verändern…"}
+  - {t: 661, title: "Warum HBM und modernes Packaging der…"}
+  - {t: 948, title: "Nvidia wechselt in Asien vom Verkauf…"}
+  - {t: 1197, title: "Schmuggelanklagen und das…"}
+  - {t: 1419, title: "Hardware-Leasing gegen Kauf"}
+  - {t: 1654, title: "Was das für Asiens KI-Lieferkette ab…"}
 ---
 
 ## The short version
