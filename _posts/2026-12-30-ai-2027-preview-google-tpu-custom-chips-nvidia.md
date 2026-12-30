@@ -34,6 +34,30 @@ faq:
     answer: "Nvidia said in November 2026 that Vera Rubin Ultra remained on track for 2027, with Feynman planned for 2028. Its earlier roadmap placed Rubin Ultra in the second half of 2027. No exact launch day has been announced."
   - question: "Could memory shortages limit AI chip production in 2027?"
     answer: "DigiTimes Research forecasts that high-bandwidth memory supply will remain insufficient in 2027 and, together with advanced substrates, constrain accelerator shipments. Micron said in December 2026 that its HBM supply for the following year was effectively sold out."
+audio: /assets/audio/ai-2027-preview-google-tpu-custom-chips-nvidia.mp3
+audio_voice: Andrew
+audio_duration: "18:28"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 67, title: "Two kinds of AI chips"}
+  - {t: 166, title: "Google turns its TPUs into a wider…"}
+  - {t: 293, title: "Units, performance and revenue tell…"}
+  - {t: 456, title: "AMD, Amazon and the question of software"}
+  - {t: 642, title: "What Nvidia and AMD plan to launch next"}
+  - {t: 764, title: "TSMC and memory limit every competitor"}
+  - {t: 983, title: "What to watch in 2027"}
+audio_de: /assets/audio/ai-2027-preview-google-tpu-custom-chips-nvidia-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "21:49"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 84, title: "Zwei Arten von KI-Chips"}
+  - {t: 194, title: "Google macht seine TPUs zu einem…"}
+  - {t: 344, title: "Stückzahlen, Leistung und Umsatz zeigen…"}
+  - {t: 541, title: "AMD, Amazon und die Frage der Software"}
+  - {t: 760, title: "Nvidias und AMDs nächste Produkte"}
+  - {t: 913, title: "TSMC und Speicher begrenzen alle…"}
+  - {t: 1143, title: "Worauf 2027 zu achten ist"}
 ---
 
 ## The short version
