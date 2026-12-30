@@ -32,6 +32,30 @@ faq:
     answer: "As of 31 December 2026, India had not adopted a dedicated comprehensive AI law. MeitY's consultation on a regulatory framework is open until 31 January 2027. Existing laws and rules, including labelling requirements for AI-generated content, already apply."
   - question: "When will Tata's semiconductor factory in Dholera start?"
     answer: "MeitY's year-end review of December 2026 said the Tata Electronics fabrication plant in Dholera is expected to be commissioned in 2028."
+audio: /assets/audio/ai-2027-preview-india.mp3
+audio_voice: Andrew
+audio_duration: "17:49"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 71, title: "What are the IndiaAI Mission's…"}
+  - {t: 186, title: "What comes next for Sarvam, BharatGen…"}
+  - {t: 395, title: "How fast will India's data centres and…"}
+  - {t: 548, title: "Will India manufacture more of its own…"}
+  - {t: 669, title: "What will AI mean for India's IT…"}
+  - {t: 805, title: "Which data protection and AI rules…"}
+  - {t: 977, title: "What to watch in 2027"}
+audio_de: /assets/audio/ai-2027-preview-india-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "21:36"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 79, title: "Welche Prioritäten hat die IndiaAI…"}
+  - {t: 220, title: "Wie geht es mit Sarvam, BharatGen und…"}
+  - {t: 472, title: "Wie schnell wachsen Indiens…"}
+  - {t: 662, title: "Wird Indien 2027 mehr eigene KI-Chips…"}
+  - {t: 792, title: "Was bedeutet KI für Indiens IT-Dienste…"}
+  - {t: 966, title: "Welche Datenschutz- und KI-Regeln…"}
+  - {t: 1181, title: "Worauf 2027 zu achten ist"}
 ---
 
 ## The short version
