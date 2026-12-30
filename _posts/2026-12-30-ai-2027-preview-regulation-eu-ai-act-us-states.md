@@ -47,6 +47,30 @@ faq:
   answer: From 2 December 2027, under Regulation (EU) 2026/1744. High-risk AI related to regulated products under Annex I follows on 2 August 2028.
 - question: When must EU national AI regulatory sandboxes be operational?
   answer: By 2 August 2027. The original AI Act specified 2 August 2026, and Regulation (EU) 2026/1744 replaced that date.
+audio: /assets/audio/ai-2027-preview-regulation-eu-ai-act-us-states.mp3
+audio_voice: Andrew
+audio_duration: "18:45"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 64, title: "Colorado and California"}
+  - {t: 246, title: "New York, Illinois and Washington"}
+  - {t: 420, title: "The federal debate"}
+  - {t: 583, title: "EU AI Act"}
+  - {t: 710, title: "EU deadlines in summer 2027"}
+  - {t: 852, title: "EU high-risk AI from 2 December 2027"}
+  - {t: 999, title: "What to watch in 2027"}
+audio_de: /assets/audio/ai-2027-preview-regulation-eu-ai-act-us-states-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "21:47"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 77, title: "Colorado und Kalifornien"}
+  - {t: 293, title: "New York, Illinois und Washington"}
+  - {t: 496, title: "Die Debatte auf Bundesebene"}
+  - {t: 694, title: "EU-KI-Verordnung"}
+  - {t: 838, title: "EU-Fristen im Sommer 2027"}
+  - {t: 998, title: "Hochrisiko-KI in der EU ab Dezember 2027"}
+  - {t: 1164, title: "Worauf 2027 zu achten ist"}
 ---
 
 ## The short version
