@@ -18,6 +18,32 @@ faq:
 - {question: 'How widely are companies using AI agents?', answer: 'In McKinsey''s survey conducted from May to June 2026, 40% of respondents at organizations with annual revenue above one billion US dollars said their organization was scaling AI agents in at least one function. At smaller organizations, the share was 22%.'}
 - {question: 'What did Gartner predict about agentic AI projects in 2027?', answer: 'In June 2025, Gartner predicted that more than 40% of agentic AI projects would be canceled by the end of 2027 because of rising costs, unclear business value or inadequate risk controls. This remains a forecast rather than a measured result.'}
 - {question: 'Can AI agents already run a company on their own?', answer: 'Two public experiments reported in December 2026 found that small groups of businesses run by AI agents lost money. Andon Labs tested 15 businesses over 77 hours, and The General Intelligence Company of New York tested seven over twelve days. Both tests were short and do not rule out useful results for narrower, supervised tasks.'}
+audio: /assets/audio/ai-2027-preview-agents-at-work-hype-reality.mp3
+audio_voice: Andrew
+audio_duration: "17:23"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 67, title: "What Suleyman, Gil and Clark predict"}
+  - {t: 304, title: "The skeptical case"}
+  - {t: 387, title: "What companies report about adoption"}
+  - {t: 552, title: "Jobs: what Goldman Sachs expects in 2027"}
+  - {t: 646, title: "Two experiments with AI-run companies"}
+  - {t: 782, title: "Why agent projects may be canceled"}
+  - {t: 885, title: "What to watch in 2027"}
+  - {t: 976, title: "How to judge the claims as the year…"}
+audio_de: /assets/audio/ai-2027-preview-agents-at-work-hype-reality-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "21:03"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 85, title: "Was Suleyman, Gil und Clark vorhersagen"}
+  - {t: 363, title: "Die skeptische Sicht"}
+  - {t: 461, title: "Was Unternehmen über den Einsatz…"}
+  - {t: 651, title: "Arbeitsmarkt"}
+  - {t: 768, title: "Zwei Experimente mit Unternehmen unter…"}
+  - {t: 930, title: "Warum Agentenprojekte eingestellt…"}
+  - {t: 1054, title: "Worauf 2027 zu achten ist"}
+  - {t: 1175, title: "Wie sich die Behauptungen im Laufe des…"}
 ---
 
 ## The short version
