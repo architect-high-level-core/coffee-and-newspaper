@@ -32,6 +32,32 @@ faq:
     answer: "CES 2027 takes place in Las Vegas from 6 to 9 January 2027."
   - question: "Why did a Dutch court restrict Meta's smart glasses?"
     answer: "On 24 December 2026, an Amsterdam court issued an interim order stopping Meta's sales of camera-equipped glasses in the Netherlands because of privacy risks to bystanders. Meta disagreed and said it would appeal."
+audio: /assets/audio/ai-2027-preview-devices-openai-apple-glasses.mp3
+audio_voice: Andrew
+audio_duration: "17:10"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 66, title: "OpenAI and Jony Ive"}
+  - {t: 207, title: "Apple: Reported glasses and camera…"}
+  - {t: 342, title: "Meta, Google and Samsung"}
+  - {t: 497, title: "CES in January"}
+  - {t: 581, title: "Rising component costs and the price of…"}
+  - {t: 703, title: "Privacy: The people who did not choose…"}
+  - {t: 823, title: "Lessons from Humane, Rabbit and the…"}
+  - {t: 946, title: "What to watch in 2027"}
+audio_de: /assets/audio/ai-2027-preview-devices-openai-apple-glasses-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "20:17"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 77, title: "OpenAI und Jony Ive"}
+  - {t: 236, title: "Apple: Berichte über Brillen und…"}
+  - {t: 377, title: "Meta, Google und Samsung"}
+  - {t: 565, title: "CES im Januar"}
+  - {t: 669, title: "Steigende Bauteilkosten und der Preis…"}
+  - {t: 812, title: "Datenschutz"}
+  - {t: 954, title: "Lehren aus Humane, Rabbit und der…"}
+  - {t: 1106, title: "Worauf 2027 zu achten ist"}
 ---
 ## The short version
 
