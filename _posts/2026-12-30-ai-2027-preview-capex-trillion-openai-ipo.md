@@ -44,6 +44,28 @@ faq:
   answer: OpenAI has not announced a date. Business Insider reported on 11 December 2026 that the company was optimistic about listing in the first half of 2027. The amount it would raise and its IPO valuation have not been announced.
 - question: Will the AI boom continue or end in a bust in 2027?
   answer: Analysts disagree. Optimists expect falling costs and wider adoption to generate growing revenue. Sceptics warn that capacity could outpace demand and that heavier reliance on debt and interconnected financing could amplify losses if confidence falls.
+audio: /assets/audio/ai-2027-preview-capex-trillion-openai-ipo.mp3
+audio_voice: Andrew
+audio_duration: "19:02"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 70, title: "How much could the hyperscalers spend…"}
+  - {t: 238, title: "Cash flows shrink as borrowing grows"}
+  - {t: 446, title: "How much revenue does AI need to…"}
+  - {t: 594, title: "What an OpenAI IPO would test"}
+  - {t: 844, title: "Boom or bust"}
+  - {t: 1023, title: "What to watch in 2027"}
+audio_de: /assets/audio/ai-2027-preview-capex-trillion-openai-ipo-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "21:27"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 81, title: "Wie viel könnten die Hyperscaler 2027…"}
+  - {t: 271, title: "Weniger freier Cashflow, mehr Schulden"}
+  - {t: 507, title: "Wie viel Umsatz muss KI erwirtschaften?"}
+  - {t: 662, title: "Was ein Börsengang von OpenAI zeigen…"}
+  - {t: 940, title: "Boom oder Einbruch"}
+  - {t: 1144, title: "Worauf 2027 zu achten ist"}
 ---
 
 ## The short version
