@@ -46,6 +46,29 @@ faq:
   answer: Rapidus officially aims to start mass production between October 2027 and March 2028. Reuters and Nikkei reported in December 2026 that some advanced AI chips could follow only in fiscal 2028 or later.
 - question: Is Japan restricting overseas access to its AI data centres?
   answer: Japan plans to amend its foreign trade law in 2027 to regulate the provision of advanced computing services to overseas users. According to a trade ministry official, the proposal is not a blanket ban and would exclude routine commercial uses.
+audio: /assets/audio/ai-2027-preview-japan.mp3
+audio_voice: Andrew
+audio_duration: "17:52"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 224, title: "Noetra and Japan's national AI models"}
+  - {t: 397, title: "SoftBank, Sakana AI and NTT take…"}
+  - {t: 592, title: "Physical AI and robots"}
+  - {t: 726, title: "Rapidus and the uncertain 2nm milestone"}
+  - {t: 845, title: "Data centres and proposed controls on…"}
+  - {t: 967, title: "What to watch in 2027"}
+audio_de: /assets/audio/ai-2027-preview-japan-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "20:00"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 62, title: "Die Regierungsstrategie und der…"}
+  - {t: 251, title: "Noetra und Japans nationale KI-Modelle"}
+  - {t: 443, title: "SoftBank, Sakana AI und NTT verfolgen…"}
+  - {t: 666, title: "Physische KI und Roboter"}
+  - {t: 818, title: "Rapidus und der ungewisse Schritt zu 2…"}
+  - {t: 955, title: "Rechenzentren und geplante Kontrollen…"}
+  - {t: 1063, title: "Worauf 2027 zu achten ist"}
 ---
 
 ## The short version
