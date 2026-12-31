@@ -32,6 +32,30 @@ faq:
   answer: China's October 2026 export-control proposal said technology already released as open source would remain unaffected, and services offered through apps, websites and programming interfaces would be excluded. The final version of the proposed controls had not been reported as of 30 December 2026, so the rules for future releases remain uncertain.
 - question: Are Chinese humanoid robots already doing large amounts of factory work?
   answer: Only to a limited extent. Interact Analysis said in late 2026 that fewer than 20 percent of the robots worked in settings such as factories and warehouses. It expects that share to reach about 25 percent in 2027.
+audio: /assets/audio/ai-2027-preview-china.mp3
+audio_voice: Andrew
+audio_duration: "17:42"
+audio_chapters:
+  - {t: 0, title: "The short version"}
+  - {t: 72, title: "The government's agenda"}
+  - {t: 253, title: "Regulation"}
+  - {t: 419, title: "Open-weight models"}
+  - {t: 563, title: "Funding and IPOs"}
+  - {t: 705, title: "Robotics"}
+  - {t: 836, title: "US-China relations"}
+  - {t: 970, title: "What to watch in 2027"}
+audio_de: /assets/audio/ai-2027-preview-china-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "21:18"
+audio_de_chapters:
+  - {t: 0, title: "Die Kurzfassung"}
+  - {t: 90, title: "Die Agenda der Regierung"}
+  - {t: 306, title: "Regulierung"}
+  - {t: 497, title: "Modelle mit offenen Gewichten"}
+  - {t: 664, title: "Finanzierung und Börsengänge"}
+  - {t: 837, title: "Robotik: von steigender Produktion zu…"}
+  - {t: 997, title: "Beziehungen zwischen den USA und China"}
+  - {t: 1158, title: "Worauf 2027 zu achten ist"}
 ---
 
 ## The short version
